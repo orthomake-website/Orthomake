@@ -1,0 +1,29 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	// The Worker's name in the Cloudflare dashboard.
+	"name": "orthomake-website",
+	"main": ".open-next/worker.js",
+	"compatibility_date": "2026-11-01",
+	"compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+	"assets": {
+		"directory": ".open-next/assets",
+		"binding": "ASSETS"
+	},
+	"services": [
+		{
+			// Self-reference used by OpenNext. Must match "name" above.
+			"binding": "WORKER_SELF_REFERENCE",
+			"service": "orthomake-website"
+		}
+	],
+	"observability": {
+		"enabled": true
+	},
+	// Plain (non-secret) settings. Secrets such as RESEND_API_KEY and
+	// TURNSTILE_SECRET_KEY are added with `npx wrangler secret put NAME`
+	// or in the dashboard, never here.
+	"vars": {
+		"NEXT_PUBLIC_SITE_URL": "https://orthomake.ca",
+		"CONTACT_TO_EMAIL": "info@orthomake.ca"
+	}
+}

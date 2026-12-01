@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+/*
+ * Brand tokens. Tailwind 4 reads these and creates utilities such as
+ * bg-brand, text-ink and font-display.
+ *
+ * Contrast notes (WCAG 2.1 AA):
+ * - brand (#002060) on white: 15:1. Use for text, buttons and links.
+ * - accent (#00B0F0) on white: about 2.3:1. Decoration only, never text.
+ * - muted (#46515E) on white and on mist: above 7:1.
+ */
+@theme {
+  --color-brand: #002060;
+  --color-brand-dark: #001645;
+  --color-brand-deep: #000f33;
+  --color-accent: #00b0f0;
+  --color-accent-soft: #7fd6f7;
+  --color-mist: #eef6fb;
+  --color-mist-strong: #dcecf7;
+  --color-ink: #14202e;
+  --color-muted: #46515e;
+  --color-line: #c3ced9;
+
+  --font-sans: var(--font-atkinson), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-montserrat), var(--font-atkinson), ui-sans-serif, sans-serif;
+
+  --container-page: 72rem;
+  --container-reading: 46rem;
+}
+
+@layer base {
+  html {
+    /* Lets anchor links (#request, FAQ topics) clear the sticky call bar. */
+    scroll-padding-top: 6rem;
+  }
+
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+    /* 20px body text, scaled from the visitor's own browser setting. */
+    font-size: 1.25rem;
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display font-bold text-brand;
+    line-height: 1.2;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Underlined links are easier to spot for older and low-vision readers. */
+  a {
+    text-underline-offset: 0.2em;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-brand);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  .on-dark :focus-visible {
+    outline-color: #ffffff;
+  }
+
+  summary {
+    cursor: pointer;
+  }
+
+  /* Hide the default disclosure triangle; Accordion draws its own icon. */
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+@layer components {
+  .prose-copy > * + * {
+    margin-top: 1rem;
+  }
+}

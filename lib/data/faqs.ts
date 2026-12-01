@@ -1,0 +1,262 @@
+/**
+ * Frequently asked questions, grouped by topic.
+ *
+ * Every answer here comes from the clinic's own brief, either from its FAQ
+ * list or from its "Your Journey" and "Prosthetic Solutions" copy. Medical
+ * answers should only ever come from the clinic.
+ *
+ * A question whose `answer` is `null` is still waiting on the clinic. It is
+ * hidden on the site until an answer is added, so nothing half-finished is
+ * shown to patients.
+ */
+
+export type Faq = {
+  id: string;
+  question: string;
+  /** One string per paragraph, or null if the clinic hasn't answered yet. */
+  answer: string[] | null;
+  /** Optional link shown after the answer. */
+  link?: { href: string; label: string };
+};
+
+export type FaqGroup = {
+  id: string;
+  title: string;
+  faqs: Faq[];
+  /** Shown instead of the questions when none in the group has an answer yet. */
+  emptyMessage?: string;
+};
+
+export const faqIntro =
+  "Whether you are preparing for your first prosthesis, considering an upgrade, or experiencing changes in the fit of your current device, we are here to help. Here are answers to some commonly asked questions about prosthetic care.";
+
+export const faqGroups: FaqGroup[] = [
+  {
+    id: "understanding",
+    title: "Understanding prosthetic care",
+    faqs: [
+      {
+        id: "what-is-a-prosthesis",
+        question: "What is a prosthesis?",
+        answer: [
+          "A prosthesis is an artificial limb designed to support mobility, independence, and participation in everyday activities. Modern prosthetic technology offers a wide range of options that can be tailored to each person's physical needs, lifestyle, and mobility goals.",
+        ],
+      },
+      {
+        id: "who-can-benefit",
+        question: "Who can benefit from a prosthesis?",
+        answer: null,
+      },
+      {
+        id: "types",
+        question: "What types of prostheses are available?",
+        answer: [
+          "The most appropriate prosthesis depends on the level of limb loss, residual limb characteristics, physical abilities, daily activities, and personal goals. For lower limbs, options range from partial foot prostheses to prostheses for limb loss at the hip or pelvis.",
+        ],
+        link: { href: "/prosthetic-solutions", label: "See prosthetic solutions" },
+      },
+    ],
+  },
+  {
+    id: "after-amputation",
+    title: "After amputation",
+    faqs: [
+      {
+        id: "immediately-after",
+        question: "What should I expect immediately after amputation?",
+        answer: [
+          "After amputation, your body goes through a healing and adaptation phase. It is normal to experience pain, swelling, and emotional changes. The residual limb needs time to heal before prosthetic fitting.",
+          "Early rehabilitation focuses on wound care, positioning, and maintaining strength in the rest of the body.",
+        ],
+      },
+      {
+        id: "wound-healing",
+        question: "How long does wound healing take?",
+        answer: [
+          "Wound healing typically takes 4 to 8 weeks, depending on your health, circulation, and any complications such as infection or diabetes. Proper wound care, nutrition, and avoiding pressure on the surgical site are essential for healing.",
+        ],
+      },
+      {
+        id: "phantom-sensation",
+        question: "What is phantom limb sensation?",
+        answer: [
+          "Phantom limb sensation is the feeling that the amputated limb is still present. It is very common and not harmful. It may feel like tingling, movement, or temperature changes, and it usually decreases over time.",
+        ],
+      },
+      {
+        id: "phantom-pain",
+        question: "What is phantom limb pain?",
+        answer: [
+          "Phantom limb pain is pain felt in the missing limb. It can feel burning, stabbing, or cramping. Treatments include medication, mirror therapy, desensitization, and prosthetic use.",
+        ],
+      },
+      {
+        id: "swelling",
+        question: "Why is my residual limb swollen?",
+        answer: [
+          "Swelling is a normal part of healing. It decreases with compression (shrinker socks), elevation, and regular bandaging. Swelling must be controlled before prosthetic fitting.",
+        ],
+      },
+      {
+        id: "skin-care",
+        question: "How do I care for the skin on my residual limb?",
+        answer: [
+          "Clean it daily with mild soap and water, dry it thoroughly, and check for redness or wounds. Skin care is essential because the prosthesis applies pressure and friction.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "getting-started",
+    title: "Getting started",
+    faqs: [
+      {
+        id: "first-prosthesis",
+        question: "How do I get my first prosthesis?",
+        answer: [
+          "Your journey begins with an initial consultation and clinical assessment. From there, we plan your prosthesis together, then move on to casting, fabrication and fitting.",
+        ],
+        link: { href: "/your-journey", label: "See each step of your journey" },
+      },
+      {
+        id: "when-to-start",
+        question: "When can I start using a prosthesis after amputation?",
+        answer: [
+          "Most patients begin prosthetic fitting 6 to 12 weeks after surgery, once the wound is healed and swelling is controlled. Your prosthetist will assess your readiness individually.",
+        ],
+      },
+      {
+        id: "first-appointment",
+        question: "What should I expect during my first appointment?",
+        answer: [
+          "We start with a conversation about your medical history, daily activities, mobility challenges, and personal goals. We also assess your residual limb, skin condition, muscle strength, joint movement, and functional abilities.",
+          "This helps us understand your individual needs, discuss suitable prosthetic options, and explain the next steps.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "fitting",
+    title: "Fitting and rehabilitation",
+    faqs: [
+      {
+        id: "customized",
+        question: "How is a prosthesis customized for each individual?",
+        answer: [
+          "Together, we develop a personalized plan based on your clinical needs and goals, including suitable socket designs, suspension systems, and prosthetic components. During fitting, we check socket comfort, alignment, stability, and function, and make adjustments as needed.",
+        ],
+      },
+      {
+        id: "how-long-to-make",
+        question: "How long does it take to make a prosthesis?",
+        answer: null,
+      },
+      {
+        id: "uncomfortable",
+        question: "What if my prosthesis becomes uncomfortable or does not fit properly?",
+        answer: [
+          "Socket discomfort can result from volume changes, poor fit, or pressure points. Small adjustments or socket modifications are often needed as the limb changes shape. Please call us if your prosthesis becomes uncomfortable.",
+        ],
+      },
+      {
+        id: "follow-up",
+        question: "Will I need follow-up appointments after receiving my prosthesis?",
+        answer: [
+          "Yes. In the first year, adjustments may be needed frequently, every few weeks or months. Over time, changes become less frequent.",
+          "Your needs may also change with residual limb volume, activity level, or general health. Regular follow-up visits, adjustments, and maintenance help keep your prosthesis comfortable and working well.",
+        ],
+      },
+      {
+        id: "physiotherapy",
+        question: "Will I need physiotherapy or prosthetic training?",
+        answer: [
+          "Learning to use a prosthesis takes time and practice, particularly for first-time users. Where appropriate, we work with your physiotherapist and rehabilitation team to support balance, walking, daily activities, and confidence.",
+        ],
+      },
+      {
+        id: "walking-difficult",
+        question: "Is walking with a prosthesis difficult?",
+        answer: [
+          "At first, yes. Walking requires training and practice. With rehabilitation, most users improve significantly in balance and confidence.",
+        ],
+      },
+      {
+        id: "learn-to-walk",
+        question: "How long does it take to learn to walk with a prosthesis?",
+        answer: [
+          "It can take weeks to months, depending on fitness, amputation level, and motivation. Consistent therapy improves outcomes.",
+        ],
+      },
+      {
+        id: "walk-normally",
+        question: "Will I be able to walk normally again?",
+        answer: [
+          "Many people regain independent walking. However, your walking pattern may differ slightly depending on the level of amputation, strength, balance, and prosthetic design.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "maintenance",
+    title: "Prosthetic components and maintenance",
+    faqs: [
+      {
+        id: "sports",
+        question: "Can I walk, exercise, or participate in sports with a prosthesis?",
+        answer: null,
+      },
+      {
+        id: "lifespan",
+        question: "How long does a prosthesis last, and when should it be replaced?",
+        answer: null,
+      },
+      {
+        id: "care",
+        question: "How should I care for my prosthesis?",
+        answer: null,
+      },
+    ],
+    emptyMessage:
+      "For questions about looking after, repairing or replacing your prosthesis, please call us and we will be happy to help.",
+  },
+  {
+    id: "funding",
+    title: "Funding and insurance in Ontario",
+    faqs: [
+      {
+        id: "ohip",
+        question: "Does OHIP cover the cost of a prosthesis?",
+        answer: null,
+      },
+      {
+        id: "other-funding",
+        question: "What other funding options are available for prosthetic devices in Ontario?",
+        answer: null,
+      },
+      {
+        id: "private-insurance",
+        question: "Does private insurance cover prosthetic devices?",
+        answer: null,
+      },
+    ],
+    emptyMessage:
+      "We review your funding options with you before any work begins. Once funding is confirmed, we finalize your prosthetic design and schedule fabrication. Please call us to talk through what applies to you.",
+  },
+  {
+    id: "contact",
+    title: "Contacting Orthomake",
+    faqs: [
+      {
+        id: "arrange-assessment",
+        question: "How do I arrange a prosthetic assessment at Orthomake?",
+        answer: [
+          "Call us, or send an appointment request through our contact page and we will call you back.",
+        ],
+        link: { href: "/contact#request", label: "Request an appointment" },
+      },
+    ],
+  },
+];
+
+/** Questions shown on the home page, by id. */
+export const featuredFaqIds = ["when-to-start", "first-appointment", "uncomfortable"];
