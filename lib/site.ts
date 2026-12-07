@@ -17,7 +17,7 @@ export const site = {
   legalName: "Orthomake Orthotics & Prosthetics",
   tagline: "Orthotics & Prosthetics",
   description:
-    "Personalized prosthetic care in Nepean, Ottawa, from a Canadian-certified prosthetist. Lower-limb prostheses, fitting, rehabilitation support and ongoing care.",
+    "Personalized upper and lower-limb prosthetic care, advancing prosthetic care through clinical expertise and research, provided by a Canadian-certified prosthetist",
 
   /** Used for canonical links, the sitemap and social previews. */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://orthomake.ca",
