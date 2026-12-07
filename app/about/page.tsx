@@ -17,7 +17,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About & Research",
   description:
-    "Meet Hossein Gholizadeh, PhD, CP(c), a Canadian-certified prosthetist and researcher, and learn about Orthomake's prosthetic research.",
+    "Meet Hossein Gholizadeh, PhD, CP(c), a Canadian-certified prosthetist and researcher.",
 };
 
 export default function AboutPage() {
