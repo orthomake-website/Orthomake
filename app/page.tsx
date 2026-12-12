@@ -24,7 +24,7 @@ const startingPoints = [
   },
   {
     title: "I already use a prosthesis",
-    body: "Adjustments, replacements and follow-up care when your fit or needs change.",
+    body: "Socket adjustments, replacements, and follow-up care as your residual limb, socket fit, or prosthetic needs change.",
     href: "/faq#fitting",
     cta: "Fitting and ongoing care",
   },
@@ -51,11 +51,11 @@ export default function HomePage() {
               Prosthetic clinic in Nepean, Ottawa
             </p>
             <h1 id="hero-heading" className="mt-4 text-4xl sm:text-5xl lg:text-[3.4rem]">
-              Personalized prosthetic care from a Canadian-certified prosthetist
+              Advancing Prosthetic Care Through Clinical Practice and Research
             </h1>
             <p className="mt-6 max-w-reading text-xl sm:text-[1.375rem]">
-              We combine extensive clinical experience with the latest advancements in prosthetic research and
-              technology to deliver individualized solutions that enhance comfort, mobility, and independence.
+              Individualized prosthetic assessment, fitting, and ongoing care informed by scientific research and extensive clinical experience,
+              with a focus on improving comfort, mobility, and quality of life.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <ButtonLink href={bookHref} icon="calendar">
