@@ -43,7 +43,7 @@ export function Header() {
             icon="calendar"
           >
             <span className="sm:hidden">Book</span>
-            <span className="hidden sm:inline">Book An Appointment</span>
+            <span className="hidden sm:inline">Book an Appointment</span>
           </ButtonLink>
         </Container>
       </aside>
