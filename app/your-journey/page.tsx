@@ -28,17 +28,17 @@ export default function JourneyPage() {
           ))}
         </div>
         <div className="mt-8">
-          <ArrowLink href="/faq#after-amputation">Questions about healing after amputation</ArrowLink>
+          <ArrowLink href="/faq#after-amputation">Questions About Healing After Amputation</ArrowLink>
         </div>
       </Section>
 
       <Section tone="mist" labelledBy="steps-heading">
-        <SectionHeading id="steps-heading">Your journey, step by step</SectionHeading>
+        <SectionHeading id="steps-heading">Your Journey, Step By Step</SectionHeading>
         <JourneyStepsFull steps={journeySteps} />
       </Section>
 
       <CallToAction
-        title="Start with a consultation"
+        title="Start With A Consultation"
         body="Your first step is a conversation with the prosthetist about your needs and goals."
       />
     </>
