@@ -15,9 +15,9 @@ import {
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "About & Research",
+  title: "About",
   description:
-    "Meet Hossein Gholizadeh, PhD, CP(c), a Canadian-certified prosthetist and researcher, and learn about Orthomake's prosthetic research.",
+    "Meet Hossein Gholizadeh, PhD, CP(c), a Canadian-certified prosthetist, and learn more about prosthetic care at ORTHOMAKE",
 };
 
 export default function AboutPage() {
@@ -97,11 +97,7 @@ export default function AboutPage() {
           </section>
         </div>
         <p className="mt-12 max-w-reading">
-          To learn more about our research projects and scientific publications, please call{" "}
-          <a href={site.phone.href} className="font-bold text-brand underline">
-            {site.phone.display}
-          </a>{" "}
-          or email{" "}
+          To learn more about our research projects and scientific publications, please email{" "}
           <a href={`mailto:${site.email}`} className="font-bold text-brand underline">
             {site.email}
           </a>
