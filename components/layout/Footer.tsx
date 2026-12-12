@@ -12,7 +12,7 @@ export function Footer() {
         <div className="flex flex-col gap-4">
           <Logo tone="light" />
           <p className="text-lg text-white/90">
-            Personalized prosthetic care from a Canadian-certified prosthetist.
+            Personalized prosthetic care focused on mobility, comfort, and independence.
           </p>
         </div>
 
