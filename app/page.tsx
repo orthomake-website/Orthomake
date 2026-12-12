@@ -48,7 +48,7 @@ export default function HomePage() {
         <Container className="grid gap-12 py-14 sm:py-20 lg:grid-cols-[1.4fr_1fr] lg:items-center">
           <div>
             <p className="font-display text-base font-semibold tracking-[0.08em] text-muted uppercase">
-              ORTHOMAKE | PROSTHETIC SERVICES
+              PROSTHETIC CARE | OTTAWA, ONTARIO
             </p>
             <h1 id="hero-heading" className="mt-4 text-4xl sm:text-5xl lg:text-[3.4rem]">
               Advancing Prosthetic Care Through Clinical Practice and Research
