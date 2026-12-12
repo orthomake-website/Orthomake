@@ -154,7 +154,7 @@ export default function HomePage() {
               ))}
             </ul>
             <div className="mt-8">
-              <ArrowLink href="/about">About Hossein and his research</ArrowLink>
+              <ArrowLink href="/about">About Hossein and His Research</ArrowLink>
             </div>
           </div>
         </div>
@@ -162,11 +162,11 @@ export default function HomePage() {
 
       {/* FAQs */}
       <Section labelledBy="faq-heading" width="prose">
-        <SectionHeading id="faq-heading">Common questions</SectionHeading>
+        <SectionHeading id="faq-heading">Common Questions</SectionHeading>
         <FaqItems faqs={featuredFaqs} />
         <div className="mt-8 flex flex-wrap gap-x-10 gap-y-4">
-          <ArrowLink href="/faq">See all questions</ArrowLink>
-          <ArrowLink href="/faq#funding">Funding and insurance</ArrowLink>
+          <ArrowLink href="/faq">See All Questions</ArrowLink>
+          <ArrowLink href="/faq#funding">Funding</ArrowLink>
         </div>
       </Section>
 
