@@ -97,7 +97,7 @@ export default function AboutPage() {
           </section>
         </div>
         <p className="mt-12 max-w-reading">
-          To learn more about our research projects and scientific publications, please email{" "}
+          To learn more about our research projects and scientific publications, please email us at {" "}
           <a href={`mailto:${site.email}`} className="font-bold text-brand underline">
             {site.email}
           </a>
