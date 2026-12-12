@@ -18,7 +18,7 @@ import { bookHref, site } from "@/lib/site";
 const startingPoints = [
   {
     title: "I am new to limb loss",
-    body: "See what to expect, from healing to walking with your first prosthesis.",
+    body: "Learn what to expect after amputation, from residual limb healing and preparation to walking with your first prosthesis.",
     href: "/your-journey",
     cta: "Your journey, step by step",
   },
