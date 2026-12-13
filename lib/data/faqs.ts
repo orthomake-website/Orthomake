@@ -61,31 +61,18 @@ export const faqGroups: FaqGroup[] = [
          "Several types of prostheses are available to replace different parts of the body following limb loss. The type of prosthesis recommended depends on the level of amputation, individual needs, activity level and functional goals.",
 
   "Upper-limb prostheses replace part or all of a missing arm or hand. They include:",
-
   "**Partial hand prostheses:** Replace part of a missing hand or fingers.",
-
   "**Transradial prostheses:** For individuals with an amputation below the elbow.",
-
   "**Transhumeral prostheses:** For individuals with an amputation above the elbow.",
-
   "**Shoulder-level prostheses:** For individuals with an amputation at or near the shoulder.",
-
   "Upper-limb prostheses may be passive (primarily cosmetic or supportive), body-powered or externally powered, such as myoelectric prostheses that use muscle signals to control movement.",
-
   "Lower-limb prostheses replace part or all of a missing leg and include:",
-
   "**Partial foot prostheses:** Replace part of a missing foot.",
-
   "**Transtibial prostheses:** For individuals with an amputation below the knee.",
-
   "**Knee disarticulation prostheses:** For individuals with an amputation through the knee joint.",
-
   "**Transfemoral prostheses:** For individuals with an amputation above the knee.",
-
   "**Hip-level prostheses:** For individuals with an amputation at the hip joint or through the pelvis.",
-
   "Lower-limb prostheses can incorporate different types of prosthetic feet and knees, ranging from mechanical designs to advanced microprocessor-controlled systems.",
-
   "The most appropriate prosthesis depends on factors such as your residual limb characteristics, physical abilities, lifestyle and personal goals. A Canadian-certified prosthetist can assess your needs and help determine the most suitable options."
 ],
         link: { href: "/prosthetic-solutions", label: "See prosthetic solutions" },
@@ -135,9 +122,7 @@ export const faqGroups: FaqGroup[] = [
           "Phantom limb sensation is the feeling that an amputated part of your limb is still present. You may experience sensations such as tingling, itching, pressure or the feeling that your missing limb is moving or changing position.",
 
 "These sensations are common after amputation. While phantom limb sensations are not necessarily painful, some people experience phantom limb pain, which may feel like burning, aching, cramping or sharp pain in the missing part of the limb.",
-
 "Both experiences are real and can vary from person to person. If you experience persistent or painful symptoms, speak with your healthcare team, as different approaches are available to help manage them.",
-
 "For more information about phantom limb sensations, pain and available management approaches, see the University Hospitals Sussex patient information guide.",
         ],
           link: { href: "https://www.uhsussex.nhs.uk/resources/phantom-limb-sensation-pain-following-amputation/?utm_source=chatgpt.com", label: "Phantom limb sensation/pain" },
@@ -149,9 +134,7 @@ export const faqGroups: FaqGroup[] = [
           "Phantom limb pain is pain that feels as though it is coming from the part of your limb that has been amputated. Although the limb is no longer present, the pain is real and is related to changes in how the brain and nervous system process signals following amputation.",
 
 "The pain can vary in intensity and may feel like burning, stabbing, cramping, squeezing, throbbing or shooting sensations. It can occur shortly after amputation or develop later.",
-
 "Phantom limb pain varies from person to person and may change over time. Several treatment approaches are available to help manage symptoms and improve comfort.",
-
 "For more information about phantom limb pain and its management, see the University Hospitals Sussex patient information guide.",
         ],
         link: { href: "https://www.uhsussex.nhs.uk/resources/phantom-limb-sensation-pain-following-amputation/?utm_source=chatgpt.com", label: "Phantom limb sensation/pain" },
@@ -202,7 +185,15 @@ export const faqGroups: FaqGroup[] = [
         id: "first-prosthesis",
         question: "How do I get my first prosthesis?",
         answer: [
-          "Your journey begins with an initial consultation and clinical assessment. From there, we plan your prosthesis together, then move on to casting, fabrication and fitting.",
+          "Getting your first prosthesis usually begins with a medical and rehabilitation assessment following amputation. The process typically involves the following steps:",
+"**1-Medical assessment:** Your surgeon or physician monitors your recovery and wound healing. Once appropriate, you may be referred to a physiatrist (rehabilitation physician) for further assessment and rehabilitation planning.",
+"**2-Rehabilitation assessment:** The physiatrist evaluates your overall health, physical abilities, mobility and rehabilitation potential to determine whether you are ready for prosthetic rehabilitation.",
+"**3-Referral to a prosthetic clinic:** If you are considered a suitable candidate, you may be referred to a prosthetic clinic for assessment by a certified prosthetist.",
+"**4-Prosthetic assessment and funding approval:** Your prosthetist evaluates your residual limb, discusses your mobility goals and recommends suitable prosthetic options. The recommended prosthesis and required documentation are then submitted to the appropriate funding program for approval.",
+"**5-Measurements and fitting:** Once funding is approved, measurements or a digital scan are taken to develop a socket that fits your residual limb. Your initial prosthesis is then fitted and adjusted as needed.",
+"**6-Rehabilitation and training:** You work with your prosthetist and rehabilitation team, which may include a physiotherapist, to learn how to use your prosthesis safely and effectively.",
+
+"The timeline varies depending on your healing progress, overall health, funding approval and individual rehabilitation needs. Your healthcare team will guide you through each stage of the process.",
         ],
         link: { href: "/your-journey", label: "See each step of your journey" },
       },
