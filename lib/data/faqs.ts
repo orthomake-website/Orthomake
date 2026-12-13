@@ -102,7 +102,7 @@ export const faqGroups: FaqGroup[] = [
         answer: [
           "Following an amputation, the initial focus is on recovery, wound healing and preparing your residual limb for rehabilitation and, eventually, prosthetic fitting.",
 
-"During this period, several factors contribute to a successful recovery and rehabilitation:
+"During this period, several factors contribute to a successful recovery and rehabilitation:",
 
 "**Pain management:** Pain should be appropriately managed to allow you to participate in daily activities and rehabilitation.",
 "**Wound healing:** The surgical incision should heal properly, with no signs of infection or other complications.",
