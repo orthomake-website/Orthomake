@@ -58,7 +58,28 @@ export const faqGroups: FaqGroup[] = [
         id: "types",
         question: "What types of prostheses are available?",
         answer: [
-          "The most appropriate prosthesis depends on the level of limb loss, residual limb characteristics, physical abilities, daily activities, and personal goals. For lower limbs, options range from partial foot prostheses to prostheses for limb loss at the hip or pelvis.",
+          `Several types of prostheses are available to replace different parts of the body following limb loss. The type of prosthesis recommended depends on the level of amputation, individual needs, activity level and functional goals.
+
+**Upper-limb prostheses** replace part or all of a missing arm or hand. They include:
+
+- **Partial hand prostheses:** Replace part of a missing hand or fingers.
+- **Transradial prostheses:** For individuals with an amputation below the elbow.
+- **Transhumeral prostheses:** For individuals with an amputation above the elbow.
+- **Shoulder-level prostheses:** For individuals with an amputation at or near the shoulder.
+
+Upper-limb prostheses may be passive (primarily cosmetic or supportive), body-powered or externally powered, such as myoelectric prostheses that use muscle signals to control movement.
+
+**Lower-limb prostheses** replace part or all of a missing leg and include:
+
+- **Partial foot prostheses:** Replace part of a missing foot.
+- **Transtibial prostheses:** For individuals with an amputation below the knee.
+- **Knee disarticulation prostheses:** For individuals with an amputation through the knee joint.
+- **Transfemoral prostheses:** For individuals with an amputation above the knee.
+- **Hip-level prostheses:** For individuals with an amputation at the hip joint or through the pelvis.
+
+Lower-limb prostheses can incorporate different types of prosthetic feet and knees, ranging from mechanical designs to advanced microprocessor-controlled systems.
+
+The most appropriate prosthesis depends on factors such as your residual limb characteristics, physical abilities, lifestyle and personal goals. A Canadian-certified prosthetist can assess your needs and help determine the most suitable options.",
         ],
         link: { href: "/prosthetic-solutions", label: "See prosthetic solutions" },
       },
