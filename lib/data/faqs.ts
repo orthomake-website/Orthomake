@@ -43,8 +43,7 @@ export const faqGroups: FaqGroup[] = [
 A lower-limb prosthesis typically consists of several components, including a socket, suspension system, structural components, and a prosthetic foot or knee, depending on the level of amputation.
 The socket is the part of the prosthesis that connects to your residual limb. It is carefully designed to provide a comfortable and secure fit while supporting your body during standing and walking.
 Modern prostheses are available in different designs and technologies to meet individual needs, activity levels, and functional goals. The right prosthesis depends on several factors, including your residual limb condition, physical abilities, lifestyle, and personal preferences.
-With appropriate fitting, rehabilitation, and ongoing care, it can help you return to many of the activities that are important in your daily life.
-",
+With appropriate fitting, rehabilitation, and ongoing care, it can help you return to many of the activities that are important in your daily life.",
         ],
       },
       {
