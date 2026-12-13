@@ -191,7 +191,7 @@ export const faqGroups: FaqGroup[] = [
 
 "For more information, see:",
                   ],
-         link: { href: "https://www.ossur.com/en-ca/prosthetics/practical-prosthetic-skin-care-for-amputees?", "https://amputee-coalition.org/skin-care-101/", label: "Skin care for amputees" },
+         link: { href: "https://www.ossur.com/en-ca/prosthetics/practical-prosthetic-skin-care-for-amputees?", label: "Skin care for amputees" },
       },
     ],
   },
