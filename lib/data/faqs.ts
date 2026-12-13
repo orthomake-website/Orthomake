@@ -36,10 +36,10 @@ export const faqGroups: FaqGroup[] = [
     title: "Understanding prosthetic care",
     faqs: [
       {
-        id: "What is a prosthetic limb?",
+        id: "Prosthetic limb",
         question: "What is a prosthetic limb?",
         answer: [
-          "prosthesis is an artificial limb designed to replace a missing body part, such as an arm or leg. It is individually designed and fitted to help people who have experienced limb loss regain mobility, function, and independence.",
+          "A prosthesis is an artificial limb designed to replace a missing body part, such as an arm or leg. It is individually designed and fitted to help people who have experienced limb loss regain mobility, function, and independence.",
   "A lower-limb prosthesis typically consists of several components, including a socket, suspension system, structural components, and a prosthetic foot or knee, depending on the level of amputation.",
   "The socket is the part of the prosthesis that connects to your residual limb. It is carefully designed to provide a comfortable and secure fit while supporting your body during standing and walking.",
   "Modern prostheses are available in different designs and technologies to meet individual needs, activity levels, and functional goals. The right prosthesis depends on several factors, including your residual limb condition, physical abilities, lifestyle, and personal preferences.",
@@ -408,7 +408,7 @@ export const faqGroups: FaqGroup[] = [
 "Your prosthetist can help provide the necessary documentation and guide you through the funding process.",
        ],  
       },
-     {
+     ],
     emptyMessage:
       "We review your funding options with you before any work begins. Once funding is confirmed, we finalize your prosthetic design and schedule fabrication. Please call us to talk through what applies to you.",
   },
@@ -430,3 +430,4 @@ export const faqGroups: FaqGroup[] = [
 
 /** Questions shown on the home page, by id. */
 export const featuredFaqIds = ["when-to-start", "first-appointment", "uncomfortable"];
+
