@@ -132,8 +132,15 @@ export const faqGroups: FaqGroup[] = [
         id: "phantom-sensation",
         question: "What is phantom limb sensation?",
         answer: [
-          "Phantom limb sensation is the feeling that the amputated limb is still present. It is very common and not harmful. It may feel like tingling, movement, or temperature changes, and it usually decreases over time.",
+          "Phantom limb sensation is the feeling that an amputated part of your limb is still present. You may experience sensations such as tingling, itching, pressure or the feeling that your missing limb is moving or changing position.",
+
+"These sensations are common after amputation. While phantom limb sensations are not necessarily painful, some people experience phantom limb pain, which may feel like burning, aching, cramping or sharp pain in the missing part of the limb.",
+
+"Both experiences are real and can vary from person to person. If you experience persistent or painful symptoms, speak with your healthcare team, as different approaches are available to help manage them.",
+
+"For more information about phantom limb sensations, pain and available management approaches, see the University Hospitals Sussex patient information guide.",
         ],
+          link: { href: "https://www.uhsussex.nhs.uk/resources/phantom-limb-sensation-pain-following-amputation/?utm_source=chatgpt.com", label: "What is phantom limb sensation?" },
       },
       {
         id: "phantom-pain",
