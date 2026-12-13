@@ -178,8 +178,20 @@ export const faqGroups: FaqGroup[] = [
         id: "skin-care",
         question: "How do I care for the skin on my residual limb?",
         answer: [
-          "Clean it daily with mild soap and water, dry it thoroughly, and check for redness or wounds. Skin care is essential because the prosthesis applies pressure and friction.",
-        ],
+          "Taking care of the skin on your residual limb is important for preventing irritation, maintaining skin health and ensuring comfortable prosthetic use.",
+
+"Some basic skin-care practices include:",
+
+"**Daily cleaning:** Gently wash your residual limb with mild soap and lukewarm water."
+"**Thorough drying:** Carefully dry the skin, particularly around skin folds."
+"**Moisturizing:** Apply a gentle, fragrance-free moisturizer to prevent dry or cracked skin. Allow it to absorb completely before putting on your prosthesis, as oily residues may affect the fit of your liner and socket. If you are unsure which moisturizer is suitable, ask your healthcare provider for advice. Avoid applying moisturizer to open wounds or areas of broken skin unless advised by your healthcare provider.",
+"**Daily inspection:** Check your skin for redness, blisters, pressure marks, irritation or wounds."
+"**Proper prosthetic hygiene:** Keep your socket and liner clean and follow the manufacturer's care instructions."
+"If you notice persistent redness, skin breakdown, blisters or signs of infection, contact your prosthetist or healthcare provider.",
+
+"For more information, see:",
+                  ],
+         link: { href: "https://www.ossur.com/en-ca/prosthetics/practical-prosthetic-skin-care-for-amputees?", "https://amputee-coalition.org/skin-care-101/", label: "Skin care for amputees" },
       },
     ],
   },
