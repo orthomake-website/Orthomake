@@ -411,7 +411,7 @@ export const faqGroups: FaqGroup[] = [
 "Your prosthetist can help provide the necessary documentation and guide you through the funding process.",
        ],  
       },
-    ],
+     {
     emptyMessage:
       "We review your funding options with you before any work begins. Once funding is confirmed, we finalize your prosthetic design and schedule fabrication. Please call us to talk through what applies to you.",
   },
