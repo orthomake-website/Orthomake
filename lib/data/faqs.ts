@@ -140,14 +140,21 @@ export const faqGroups: FaqGroup[] = [
 
 "For more information about phantom limb sensations, pain and available management approaches, see the University Hospitals Sussex patient information guide.",
         ],
-          link: { href: "https://www.uhsussex.nhs.uk/resources/phantom-limb-sensation-pain-following-amputation/?utm_source=chatgpt.com", label: "What is phantom limb sensation?" },
+          link: { href: "https://www.uhsussex.nhs.uk/resources/phantom-limb-sensation-pain-following-amputation/?utm_source=chatgpt.com", label: "Phantom limb sensation/pain" },
       },
       {
         id: "phantom-pain",
         question: "What is phantom limb pain?",
         answer: [
-          "Phantom limb pain is pain felt in the missing limb. It can feel burning, stabbing, or cramping. Treatments include medication, mirror therapy, desensitization, and prosthetic use.",
+          "Phantom limb pain is pain that feels as though it is coming from the part of your limb that has been amputated. Although the limb is no longer present, the pain is real and is related to changes in how the brain and nervous system process signals following amputation.',
+
+"The pain can vary in intensity and may feel like burning, stabbing, cramping, squeezing, throbbing or shooting sensations. It can occur shortly after amputation or develop later.",
+
+"Phantom limb pain varies from person to person and may change over time. Several treatment approaches are available to help manage symptoms and improve comfort.",
+
+"For more information about phantom limb pain and its management, see the University Hospitals Sussex patient information guide.",
         ],
+        link: { href: "https://www.uhsussex.nhs.uk/resources/phantom-limb-sensation-pain-following-amputation/?utm_source=chatgpt.com", label: "Phantom limb sensation/pain" },
       },
       {
         id: "swelling",
