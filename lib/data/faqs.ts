@@ -182,11 +182,11 @@ export const faqGroups: FaqGroup[] = [
 
 "Some basic skin-care practices include:",
 
-"**Daily cleaning:** Gently wash your residual limb with mild soap and lukewarm water."
-"**Thorough drying:** Carefully dry the skin, particularly around skin folds."
+"**Daily cleaning:** Gently wash your residual limb with mild soap and lukewarm water.",
+"**Thorough drying:** Carefully dry the skin, particularly around skin folds.",
 "**Moisturizing:** Apply a gentle, fragrance-free moisturizer to prevent dry or cracked skin. Allow it to absorb completely before putting on your prosthesis, as oily residues may affect the fit of your liner and socket. If you are unsure which moisturizer is suitable, ask your healthcare provider for advice. Avoid applying moisturizer to open wounds or areas of broken skin unless advised by your healthcare provider.",
-"**Daily inspection:** Check your skin for redness, blisters, pressure marks, irritation or wounds."
-"**Proper prosthetic hygiene:** Keep your socket and liner clean and follow the manufacturer's care instructions."
+"**Daily inspection:** Check your skin for redness, blisters, pressure marks, irritation or wounds.",
+"**Proper prosthetic hygiene:** Keep your socket and liner clean and follow the manufacturer's care instructions.",
 "If you notice persistent redness, skin breakdown, blisters or signs of infection, contact your prosthetist or healthcare provider.",
 
 "For more information, see:",
