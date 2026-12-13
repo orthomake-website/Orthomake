@@ -36,7 +36,7 @@ export const faqGroups: FaqGroup[] = [
     title: "Understanding prosthetic care",
     faqs: [
       {
-        id: "what-is-a-prosthesis",
+        id: "What is a prosthetic limb?",
         question: "What is a prosthetic limb?",
         answer: [
           "prosthesis is an artificial limb designed to replace a missing body part, such as an arm or leg. It is individually designed and fitted to help people who have experienced limb loss regain mobility, function, and independence.",
@@ -49,7 +49,10 @@ export const faqGroups: FaqGroup[] = [
       {
         id: "who-can-benefit",
         question: "Who can benefit from a prosthesis?",
-        answer: null,
+        answer: [
+          "People who have experienced limb loss or were born with a limb difference may benefit from a prosthesis. A prosthesis can help replace a missing part of the body and support mobility, daily activities, independence and participation in work, recreation and other meaningful activities.",
+"The potential benefits depend on several factors, including the individual's overall health, residual limb condition, physical abilities, lifestyle and personal goals.",
+          ],
       },
       {
         id: "types",
