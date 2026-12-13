@@ -39,7 +39,7 @@ export const faqGroups: FaqGroup[] = [
         id: "what-is-a-prosthesis",
         question: "What is a prosthetic limb?",
         answer: [
-          "" prosthesis is an artificial limb designed to replace a missing body part, such as an arm or leg. It is individually designed and fitted to help people who have experienced limb loss regain mobility, function, and independence.",
+          "prosthesis is an artificial limb designed to replace a missing body part, such as an arm or leg. It is individually designed and fitted to help people who have experienced limb loss regain mobility, function, and independence.",
   "A lower-limb prosthesis typically consists of several components, including a socket, suspension system, structural components, and a prosthetic foot or knee, depending on the level of amputation.",
   "The socket is the part of the prosthesis that connects to your residual limb. It is carefully designed to provide a comfortable and secure fit while supporting your body during standing and walking.",
   "Modern prostheses are available in different designs and technologies to meet individual needs, activity levels, and functional goals. The right prosthesis depends on several factors, including your residual limb condition, physical abilities, lifestyle, and personal preferences.",
