@@ -122,7 +122,7 @@ export const faqGroups: FaqGroup[] = [
         answer: [
           "Wound healing after an amputation varies from person to person. In many cases, the surgical incision takes approximately 4 to 8 weeks to heal, although complete healing may take longer depending on the type and level of amputation, overall health, circulation and other individual factors.", 
         
-"During this period, proper wound care is essential. Your healthcare team will monitor the healing process, manage swelling and provide guidance on caring for your residual limb.
+"During this period, proper wound care is essential. Your healthcare team will monitor the healing process, manage swelling and provide guidance on caring for your residual limb.",
 "Once the incision has healed sufficiently and swelling is well managed, you can progress towards prosthetic assessment and fitting, depending on your overall recovery and rehabilitation readiness.",
 
 "If you notice increasing redness, warmth, swelling, unusual drainage, wound opening or worsening pain, contact your healthcare team promptly, as these may indicate a complication.",
