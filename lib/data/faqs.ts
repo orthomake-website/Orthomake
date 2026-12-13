@@ -199,7 +199,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         id: "when-to-start",
-        question: "When can I start using a prosthesis after amputation?",
+        question: "When can I start using a prosthesis ?",
         answer: [
           "Most patients begin prosthetic fitting 6 to 12 weeks after surgery, once the wound is healed and swelling is controlled. Your prosthetist will assess your readiness individually.",
         ],
