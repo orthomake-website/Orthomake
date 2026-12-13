@@ -98,10 +98,22 @@ export const faqGroups: FaqGroup[] = [
     faqs: [
       {
         id: "immediately-after",
-        question: "What should I expect immediately after amputation?",
+        question: "What can I expect after an amputation?",
         answer: [
-          "After amputation, your body goes through a healing and adaptation phase. It is normal to experience pain, swelling, and emotional changes. The residual limb needs time to heal before prosthetic fitting.",
-          "Early rehabilitation focuses on wound care, positioning, and maintaining strength in the rest of the body.",
+          "Following an amputation, the initial focus is on recovery, wound healing and preparing your residual limb for rehabilitation and, eventually, prosthetic fitting.",
+
+"During this period, several factors contribute to a successful recovery and rehabilitation:
+
+"**Pain management:** Pain should be appropriately managed to allow you to participate in daily activities and rehabilitation.",
+"**Wound healing:** The surgical incision should heal properly, with no signs of infection or other complications.",
+"**Swelling management:** Swelling in the residual limb should gradually decrease and become more stable.",
+"**Movement and flexibility:** Maintaining muscle strength, joint mobility and flexibility is important to help prepare for future prosthetic use.",
+"**General mobility:** Gradually improving your strength, balance and ability to move independently will support your rehabilitation.",
+
+"Recovery and preparation take different amounts of time for each person, depending on the type of amputation, overall health and individual healing progress.",
+
+"You can actively contribute to your recovery by following your healthcare team's recommendations, participating in prescribed exercises and taking care of your residual limb. With appropriate preparation and rehabilitation, you can work towards regaining independence and achieving your mobility goals.",
+
         ],
       },
       {
