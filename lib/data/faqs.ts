@@ -52,7 +52,7 @@ export const faqGroups: FaqGroup[] = [
         answer: [
           "People who have experienced limb loss or were born with a limb difference may benefit from a prosthesis. A prosthesis can help replace a missing part of the body and support mobility, daily activities, independence and participation in work, recreation and other meaningful activities.",
 "The potential benefits depend on several factors, including the individual's overall health, residual limb condition, physical abilities, lifestyle and personal goals.",
-          ],
+        ],
       },
       {
         id: "types",
@@ -74,9 +74,9 @@ export const faqGroups: FaqGroup[] = [
   "**Hip-level prostheses:** For individuals with an amputation at the hip joint or through the pelvis.",
   "Lower-limb prostheses can incorporate different types of prosthetic feet and knees, ranging from mechanical designs to advanced microprocessor-controlled systems.",
   "The most appropriate prosthesis depends on factors such as your residual limb characteristics, physical abilities, lifestyle and personal goals. A Canadian-certified prosthetist can assess your needs and help determine the most suitable options."
-],
+         ],
         link: { href: "/prosthetic-solutions", label: "See prosthetic solutions" },
-      },
+       },
     ],
   },
   {
@@ -162,20 +162,18 @@ export const faqGroups: FaqGroup[] = [
         question: "How do I care for the skin on my residual limb?",
         answer: [
           "Taking care of the skin on your residual limb is important for preventing irritation, maintaining skin health and ensuring comfortable prosthetic use.",
-
 "Some basic skin-care practices include:",
-
 "**Daily cleaning:** Gently wash your residual limb with mild soap and lukewarm water.",
 "**Thorough drying:** Carefully dry the skin, particularly around skin folds.",
 "**Moisturizing:** Apply a gentle, fragrance-free moisturizer to prevent dry or cracked skin. Allow it to absorb completely before putting on your prosthesis, as oily residues may affect the fit of your liner and socket. If you are unsure which moisturizer is suitable, ask your healthcare provider for advice. Avoid applying moisturizer to open wounds or areas of broken skin unless advised by your healthcare provider.",
 "**Daily inspection:** Check your skin for redness, blisters, pressure marks, irritation or wounds.",
 "**Proper prosthetic hygiene:** Keep your socket and liner clean and follow the manufacturer's care instructions.",
 "If you notice persistent redness, skin breakdown, blisters or signs of infection, contact your prosthetist or healthcare provider.",
-
 "For more information, see:",
-                  ],
+     ],
       link: { href: "https://amputee-coalition.org/skin-care-101/", label: "Skin care for amputees" },  
-
+  },
+    ],
   },
   {
     id: "getting-started",
@@ -192,7 +190,6 @@ export const faqGroups: FaqGroup[] = [
 "**4-Prosthetic assessment and funding approval:** Your prosthetist evaluates your residual limb, discusses your mobility goals and recommends suitable prosthetic options. The recommended prosthesis and required documentation are then submitted to the appropriate funding program for approval.",
 "**5-Measurements and fitting:** Once funding is approved, measurements or a digital scan are taken to develop a socket that fits your residual limb. Your initial prosthesis is then fitted and adjusted as needed.",
 "**6-Rehabilitation and training:** You work with your prosthetist and rehabilitation team, which may include a physiotherapist, to learn how to use your prosthesis safely and effectively.",
-
 "The timeline varies depending on your healing progress, overall health, funding approval and individual rehabilitation needs. Your healthcare team will guide you through each stage of the process.",
         ],
         link: { href: "/your-journey", label: "See each step of your journey" },
@@ -333,7 +330,7 @@ export const faqGroups: FaqGroup[] = [
 "**Specialized prostheses:** Some activities may require specific prosthetic designs or components developed for sports and higher activity levels.",
 "Your prosthetist and physiotherapist can help you choose appropriate activities, prepare for increased physical demands and progress safely towards your goals.",
 "With proper guidance, training and suitable prosthetic equipment, a prosthesis can support an active lifestyle.",
-            ],
+         ],
       },
       {
         id: "lifespan",
