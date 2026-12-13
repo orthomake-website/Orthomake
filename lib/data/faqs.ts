@@ -146,7 +146,7 @@ export const faqGroups: FaqGroup[] = [
         id: "phantom-pain",
         question: "What is phantom limb pain?",
         answer: [
-          "Phantom limb pain is pain that feels as though it is coming from the part of your limb that has been amputated. Although the limb is no longer present, the pain is real and is related to changes in how the brain and nervous system process signals following amputation.',
+          "Phantom limb pain is pain that feels as though it is coming from the part of your limb that has been amputated. Although the limb is no longer present, the pain is real and is related to changes in how the brain and nervous system process signals following amputation.",
 
 "The pain can vary in intensity and may feel like burning, stabbing, cramping, squeezing, throbbing or shooting sensations. It can occur shortly after amputation or develop later.",
 
