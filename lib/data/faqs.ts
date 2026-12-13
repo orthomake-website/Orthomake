@@ -160,7 +160,18 @@ export const faqGroups: FaqGroup[] = [
         id: "swelling",
         question: "Why is my residual limb swollen?",
         answer: [
-          "Swelling is a normal part of healing. It decreases with compression (shrinker socks), elevation, and regular bandaging. Swelling must be controlled before prosthetic fitting.",
+          "Swelling in the residual limb is common after amputation, particularly during the early stages of recovery. It occurs as part of the body's natural healing response following surgery. Fluid can accumulate in the tissues, causing the residual limb to appear swollen.",
+
+"Swelling may also be influenced by reduced movement and changes in circulation following amputation.",
+
+"**How can swelling be managed?**",
+
+"Several approaches may help reduce swelling:",
+"**Proper positioning:** Follow your healthcare team's advice on positioning your residual limb to help manage swelling.",
+"**Compression:** A properly fitted compression bandage or shrinker may help control swelling when recommended by your healthcare team.",
+"**Gentle exercises:** Appropriate movement and muscle exercises can help promote circulation.",
+"**Regular monitoring:** Changes in swelling should be monitored, particularly during preparation for prosthetic fitting.",
+"The appropriate approach depends on the stage of recovery, type of amputation and wound healing. Compression and positioning should always follow professional guidance.",
         ],
       },
       {
