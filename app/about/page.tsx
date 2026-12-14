@@ -43,7 +43,7 @@ export default function AboutPage() {
                 <p key={paragraph.slice(0, 40)}>{paragraph}</p>
               ))}
             </div>
-            {clinician.linkedInUrl ? (
+            {true ? (
   <a
     href={clinician.linkedInUrl}
     target="_blank"
