@@ -5,6 +5,7 @@ import { PageHeader } from "@/components/sections/PageHeader";
 import { ResearchList } from "@/components/sections/ResearchList";
 import { Icon } from "@/components/ui/Icon";
 import { Section, SectionHeading } from "@/components/ui/Section";
+import { site } from "@/lib/site";
 import {
   approach,
   clinician,
