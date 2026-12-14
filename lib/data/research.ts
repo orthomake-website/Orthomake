@@ -9,6 +9,7 @@ export const clinician = {
     "Throughout his career, he has collaborated with leading prosthetic manufacturers on research and clinical evaluation projects aimed at advancing prosthetic technology and improving patient outcomes. He is also the founder of the Canadian Prosthetics & Orthotics Journal (CPOJ), an international, peer-reviewed scientific journal.",
     "With more than 60 scientific publications, his expertise includes prosthetic socket design, suspension systems, advanced prosthetic technologies, gait analysis, and lower-limb rehabilitation. His research contributions have received international recognition, including the ISPO Forchheimer Prize.",
   ],
+  linkedInUrl: "https://ca.linkedin.com/in/hosseingholizadeh",
   highlights: [
     "More than 30 years of clinical, academic and research experience",
     "More than 60 scientific publications",
