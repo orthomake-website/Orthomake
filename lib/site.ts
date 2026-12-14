@@ -62,7 +62,8 @@ export const navLinks = [
   { href: "/", label: "Home" },
   { href: "/your-journey", label: "Your Journey" },
   { href: "/prosthetic-solutions", label: "Prosthetic Solutions" },
-  { href: "/about", label: "About & Research" },
+  { href: "/about", label: "About" },
+  { href: "/funding", label: "Funding" },
   { href: "/faq", label: "FAQs" },
   { href: "/contact", label: "Contact" },
 ] as const;
