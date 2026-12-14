@@ -10,7 +10,6 @@ import {
   clinician,
   currentResearch,
 } from "@/lib/data/research";
-import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About",
@@ -44,7 +43,7 @@ export default function AboutPage() {
               ))}
             </div>
             {site.linkedInUrl ? (
-              <a href={site.linkedInUrl} className="mt-8 inline-flex items-center gap-2 font-bold text-brand underline">
+              <<a href={clinician.linkedInUrl} className="mt-8 inline-flex items-center gap-2 font-bold text-brand underline">
                 <span>Connect on LinkedIn</span>
                 <Icon name="external" className="size-5" />
               </a>
