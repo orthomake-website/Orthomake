@@ -17,13 +17,13 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Meet Hossein Gholizadeh, PhD, CP(c), a Canadian-certified prosthetist, and learn more about prosthetic care at ORTHOMAKE",
+    "Meet Hossein Gholizadeh, PhD, CP(c), a Canadian-Certified Prosthetist, and learn more about prosthetic care at ORTHOMAKE",
 };
 
 export default function AboutPage() {
   return (
     <>
-      <PageHeader eyebrow="About Orthomake" title={clinician.name} intro={<p className="font-bold">{clinician.role}</p>}>
+      <PageHeader title={clinician.name} intro={<p className="font-bold">{clinician.role}</p>}>
         <nav aria-label="On this page" className="flex flex-wrap gap-x-8 gap-y-3">
           <a href="#approach" className="font-bold text-brand underline">
             Our approach
