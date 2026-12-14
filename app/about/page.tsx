@@ -9,8 +9,6 @@ import {
   approach,
   clinician,
   currentResearch,
-  previousResearch,
-  previousResearchIntro,
 } from "@/lib/data/research";
 import { site } from "@/lib/site";
 
