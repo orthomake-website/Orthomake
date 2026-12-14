@@ -78,30 +78,25 @@ export default function AboutPage() {
       </Section>
 
       <Section id="research" labelledBy="research-heading">
-        <SectionHeading id="research-heading">Research projects</SectionHeading>
-        <div className="grid gap-14 lg:grid-cols-2">
-          <section aria-labelledby="current-heading">
-            <h3 id="current-heading" className="mb-4 font-display text-2xl text-ink">
-              Current research
-            </h3>
-            <ResearchList projects={currentResearch} />
-          </section>
-          <section aria-labelledby="previous-heading">
-            <h3 id="previous-heading" className="font-display text-2xl text-ink">
-              Previous research
-            </h3>
-            <p className="mt-2 mb-4 text-muted">{previousResearchIntro}</p>
-            <ResearchList projects={previousResearch} />
-          </section>
-        </div>
-        <p className="mt-12 max-w-reading">
-          To learn more about our research projects and scientific publications, please email us at {" "}
-          <a href={`mailto:${site.email}`} className="font-bold text-brand underline">
-            {site.email}
-          </a>
-          .
-        </p>
-      </Section>
+  <SectionHeading id="research-heading">Research projects</SectionHeading>
+
+  <div className="max-w-reading">
+    <section aria-labelledby="current-heading">
+      <h3 id="current-heading" className="mb-4 font-display text-2xl text-ink">
+        Current research
+      </h3>
+      <ResearchList projects={currentResearch} />
+    </section>
+  </div>
+
+  <p className="mt-12 max-w-reading">
+    To learn more about our research projects and scientific publications, please email us at{" "}
+    <a href={`mailto:${site.email}`} className="font-bold text-brand underline">
+      {site.email}
+    </a>
+    .
+  </p>
+</Section>
 
       <CallToAction />
     </>
