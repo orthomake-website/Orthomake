@@ -19,7 +19,7 @@ export const clinician = {
 };
 
 export const approach = {
-  title: "Where research meets clinical practice",
+  title: "Where research meets clinical practice", 
   paragraphs: [
     "At Orthomake, we believe that better prosthetic care begins with combining scientific research and clinical expertise. Our approach integrates evidence-based knowledge, biomechanical principles, and hands-on clinical experience to guide prosthetic assessment, design, fitting, and follow-up.",
     "With a strong background in prosthetic research and innovation, we aim to translate scientific findings into practical clinical solutions, helping individuals achieve better comfort, function, mobility, and quality of life.",
