@@ -60,9 +60,9 @@ export const fullAddress = `${site.address.street}, ${site.address.city}, ${site
 
 export const navLinks = [
   { href: "/", label: "Home" },
+  { href: "/about", label: "About" },
   { href: "/your-journey", label: "Your Journey" },
   { href: "/prosthetic-solutions", label: "Prosthetic Solutions" },
-  { href: "/about", label: "About" },
   { href: "/funding", label: "Funding" },
   { href: "/faq", label: "FAQs" },
   { href: "/contact", label: "Contact" },
