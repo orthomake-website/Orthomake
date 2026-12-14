@@ -42,12 +42,17 @@ export default function AboutPage() {
                 <p key={paragraph.slice(0, 40)}>{paragraph}</p>
               ))}
             </div>
-            {site.linkedInUrl ? (
-              <<a href={clinician.linkedInUrl} className="mt-8 inline-flex items-center gap-2 font-bold text-brand underline">
-                <span>Connect on LinkedIn</span>
-                <Icon name="external" className="size-5" />
-              </a>
-            ) : null}
+            {clinician.linkedInUrl ? (
+  <a
+    href={clinician.linkedInUrl}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="mt-8 inline-flex items-center gap-2 font-bold text-brand underline"
+  >
+    <span>Connect with Hossein on LinkedIn</span>
+    <Icon name="external" className="size-5" />
+  </a>
+) : null}
           </div>
           <aside aria-labelledby="highlights-heading" className="self-start rounded-2xl bg-mist p-7">
             <h3 id="highlights-heading" className="text-2xl">
