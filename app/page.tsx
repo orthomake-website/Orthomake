@@ -1,5 +1,6 @@
 import Link from "next/link";
 
+import HeroSlideshow from "@/components/HeroSlideshow";
 import { CallToAction } from "@/components/sections/CallToAction";
 import { ClinicDetails } from "@/components/sections/ClinicDetails";
 import { FaqItems } from "@/components/sections/FaqList";
