@@ -20,6 +20,14 @@ const images = [
     src: "/images/Harley.jpg",
     alt: "Personalized prosthetic socket design",
   },
+  {
+    src: "/images/TT%20Prostheses.jpg",
+    alt: "Transtibial prostheses",
+  },
+  {
+    src: "/images/Running.jpg",
+    alt: "Running with a prosthesis",
+  },
 ];
 
 export default function HeroSlideshow() {
