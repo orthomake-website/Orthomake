@@ -68,7 +68,7 @@ export default function HomePage() {
 
           <div className="overflow-hidden rounded-2xl">
            <img
-             src="/clinical-fitting.jpg"
+             src="/images/clinical-fitting.jpg"
              alt="Clinical assessment of an innovative prosthetic limb"
              className="w-full h-auto object-cover"
            />
