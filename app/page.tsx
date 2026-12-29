@@ -54,8 +54,7 @@ export default function HomePage() {
               Advancing Prosthetic Care Through Clinical Practice and Research
             </h1>
             <p className="mt-6 max-w-reading text-xl sm:text-[1.375rem]">
-              Individualized prosthetic assessment, fitting, and ongoing care informed by scientific research and extensive clinical experience,
-              with a focus on improving comfort, mobility, and quality of life.
+              Personalized prosthetic care combining scientific research and clinical expertise to improve comfort, mobility, and quality of life.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <ButtonLink href={bookHref} icon="calendar">
