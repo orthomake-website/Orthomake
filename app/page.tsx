@@ -44,7 +44,7 @@ export default function HomePage() {
   return (
     <>
       {/* Hero */}
-      <section aria-labelledby="hero-heading" className="border-b border-line bg-mist">
+      <section aria-labelledby="hero-heading" className="border-b border-line bg-[#F4F6F8]">
         <Container className="grid gap-12 py-14 sm:py-20 lg:grid-cols-[1.4fr_1fr] lg:items-center">
           <div>
             <p className="font-display text-base font-semibold tracking-[0.08em] text-muted uppercase">
