@@ -66,15 +66,13 @@ export default function HomePage() {
             </div>
           </div>
 
-          <aside
-            aria-labelledby="visit-heading"
-            className="rounded-2xl border-2 border-line bg-white p-7 shadow-sm sm:p-8"
-          >
-            <h2 id="visit-heading" className="mb-6 text-2xl">
-              Visit or call the clinic
-            </h2>
-            <ClinicDetails headingLevel={3} />
-          </aside>
+          <div className="overflow-hidden rounded-2xl">
+           <img
+             src="/clinical-fitting.jpg"
+             alt="Clinical assessment of an innovative prosthetic limb"
+             className="w-full h-auto object-cover"
+           />
+        </div>
         </Container>
       </section>
 
