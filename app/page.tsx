@@ -66,14 +66,7 @@ export default function HomePage() {
               </ButtonLink>
             </div>
           </div>
-
-          <div className="overflow-hidden rounded-2xl">
-           <img
-             src="/images/clinical-fitting.jpg"
-             alt="Clinical assessment of an innovative prosthetic limb"
-             className="w-full h-auto object-cover"
-           />
-        </div>
+        <HeroSlideshow />
         </Container>
       </section>
 
