@@ -10,16 +10,16 @@
  * - muted (#46515E) on white and on mist: above 7:1.
  */
 @theme {
-  --color-brand: #002060;
-  --color-brand-dark: #001645;
-  --color-brand-deep: #000f33;
-  --color-accent: #00b0f0;
-  --color-accent-soft: #7fd6f7;
-  --color-mist: #eef6fb;
-  --color-mist-strong: #dcecf7;
-  --color-ink: #14202e;
-  --color-muted: #46515e;
-  --color-line: #c3ced9;
+ --color-brand: #002060;
+--color-brand-dark: #001645;
+--color-brand-deep: #000f33;
+--color-accent: #00b0f0;
+--color-accent-soft: #7fd6f7;
+--color-mist: #F4F6F8;
+--color-mist-strong: #E5E9EE;
+--color-ink: #14202e;
+--color-muted: #46515e;
+--color-line: #c3ced9;
 
   --font-sans: var(--font-atkinson), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-montserrat), var(--font-atkinson), ui-sans-serif, sans-serif;
