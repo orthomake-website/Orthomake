@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 
 import HeroSlideshow from "@/components/HeroSlideshow";
@@ -36,30 +35,45 @@ export default function HomePage() {
   return (
     <>
       {/* Hero */}
-      <section aria-labelledby="hero-heading" className="border-b border-line bg-[#F4F6F8]">
+      <section
+        aria-labelledby="hero-heading"
+        className="border-b border-line bg-[#F4F6F8]"
+      >
         <Container className="grid gap-12 py-14 sm:py-20 lg:grid-cols-[1.4fr_1fr] lg:items-center">
           <div>
             <p className="font-display text-base font-semibold tracking-[0.08em] text-muted uppercase">
               PROSTHETIC CARE | OTTAWA, ONTARIO
             </p>
-            <h1 id="hero-heading" className="mt-4 text-4xl sm:text-5xl lg:text-[3.4rem]">
+
+            <h1
+              id="hero-heading"
+              className="mt-4 text-4xl sm:text-5xl lg:text-[3.4rem]"
+            >
               Advancing Prosthetic Care Through Clinical Practice and Research
             </h1>
+
             <p className="mt-6 max-w-reading text-xl sm:text-[1.375rem]">
-              Personalized prosthetic care combining scientific research and clinical expertise to improve comfort, mobility, and quality of life.
+              Personalized prosthetic care combining scientific research and
+              clinical expertise to improve comfort, mobility, and quality of
+              life.
             </p>
+
             <div className="mt-8 flex flex-wrap gap-4">
               <ButtonLink href={bookHref} icon="calendar">
                 Book an appointment
               </ButtonLink>
-              <ButtonLink href={site.phone.href} variant="secondary" icon="phone">
+
+              <ButtonLink
+                href={site.phone.href}
+                variant="secondary"
+                icon="phone"
+              >
                 Call {site.phone.display}
               </ButtonLink>
             </div>
           </div>
 
           <HeroSlideshow />
-
         </Container>
       </section>
 
@@ -68,20 +82,28 @@ export default function HomePage() {
         <SectionHeading id="start-heading">
           Explore Our Prosthetic Services
         </SectionHeading>
-        <ul className="grid gap-6 md:grid-cols-3">
+
+        <ul className="grid w-full grid-cols-1 gap-6 md:grid-cols-2">
           {startingPoints.map((item) => (
             <li key={item.title}>
               <Link
                 href={item.href}
-                className="group flex h-full flex-col gap-3 rounded-2xl border-2 border-line p-7 no-underline hover:border-brand hover:bg-mist"
+                className="group flex h-full flex-col gap-3 rounded-2xl border-2 border-line bg-[#F4F6F8] p-7 no-underline transition-colors duration-300 ease-in-out hover:border-brand hover:bg-[#E6EFF8] focus-visible:border-brand focus-visible:bg-[#E6EFF8]"
               >
                 <span className="font-display text-2xl font-bold text-brand">
                   {item.title}
                 </span>
-                <span className="text-ink">{item.body}</span>
+
+                <span className="text-ink">
+                  {item.body}
+                </span>
+
                 <span className="mt-auto inline-flex items-center gap-2 pt-2 font-bold text-brand underline decoration-2">
                   {item.cta}
-                  <Icon name="arrowRight" className="size-5" />
+                  <Icon
+                    name="arrowRight"
+                    className="size-5"
+                  />
                 </span>
               </Link>
             </li>
@@ -94,7 +116,9 @@ export default function HomePage() {
         <SectionHeading id="journey-heading" intro={journeyIntro}>
           Your prosthetic journey
         </SectionHeading>
+
         <JourneyStepsCompact steps={journeySteps} />
+
         <div className="mt-10">
           <ButtonLink href="/your-journey" variant="secondary">
             See each step in detail
@@ -107,7 +131,9 @@ export default function HomePage() {
         <SectionHeading id="faq-heading">
           Common Questions
         </SectionHeading>
+
         <FaqItems faqs={featuredFaqs} />
+
         <div className="mt-8 flex flex-wrap gap-x-10 gap-y-4">
           <ArrowLink href="/faq">See All Questions</ArrowLink>
           <ArrowLink href="/faq#funding">Funding</ArrowLink>
