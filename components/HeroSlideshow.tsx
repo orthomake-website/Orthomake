@@ -37,6 +37,8 @@ const images = [
 export default function HeroSlideshow() {
   const [current, setCurrent] = useState(0);
   const [paused, setPaused] = useState(false);
+  const [hovered, setHovered] = useState(false);
+  const [focused, setFocused] = useState(false);
 
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -45,17 +47,29 @@ export default function HeroSlideshow() {
   }, []);
 
   useEffect(() => {
-    if (paused) return;
+    if (paused || hovered || focused) return;
 
     const timer = setInterval(() => {
       setCurrent((prev) => (prev + 1) % images.length);
     }, 4000);
 
     return () => clearInterval(timer);
-  }, [paused]);
+  }, [paused, hovered, focused, current]);
 
   return (
-    <div className="w-full">
+    <div
+      className="w-full"
+      role="region"
+      aria-label="Prosthetic care photo slideshow"
+      onMouseEnter={() => setHovered(true)}
+      onMouseLeave={() => setHovered(false)}
+      onFocusCapture={() => setFocused(true)}
+      onBlurCapture={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget)) {
+          setFocused(false);
+        }
+      }}
+    >
       <div className="relative aspect-square overflow-hidden rounded-2xl bg-[#F4F6F8]">
         {images.map((image, index) => (
           <img
@@ -63,7 +77,7 @@ export default function HeroSlideshow() {
             src={image.src}
             alt={image.alt}
             aria-hidden={index !== current}
-            className={`absolute inset-0 h-full w-full object-contain transition-opacity duration-[1500ms] ease-in-out motion-reduce:transition-none ${
+            className={`absolute inset-0 h-full w-full object-contain transition-opacity duration-1000 ease-in-out motion-reduce:transition-none ${
               index === current ? "opacity-100" : "opacity-0"
             }`}
           />
@@ -78,18 +92,23 @@ export default function HeroSlideshow() {
             onClick={() => setCurrent(index)}
             aria-label={`Show image ${index + 1}`}
             aria-pressed={index === current}
-            className={`h-2.5 w-2.5 rounded-full ${
-              index === current
-                ? "bg-brand"
-                : "bg-gray-300"
-            }`}
-          />
+            className={`flex h-6 w-6 items-center justify-center rounded-full focus-visible:outline-2 focus-visible:outline-brand`}
+          >
+            <span
+              className={`h-2.5 w-2.5 rounded-full transition-colors duration-300 ${
+                index === current
+                  ? "bg-brand"
+                  : "bg-gray-300 hover:bg-gray-400"
+              }`}
+            />
+          </button>
         ))}
 
         <button
           type="button"
-          onClick={() => setPaused(!paused)}
-          className="ml-2 text-xs text-muted"
+          onClick={() => setPaused((prev) => !prev)}
+          aria-label={paused ? "Play slideshow" : "Pause slideshow"}
+          className="ml-2 text-xs font-medium text-muted hover:text-brand"
         >
           {paused ? "Play" : "Pause"}
         </button>
