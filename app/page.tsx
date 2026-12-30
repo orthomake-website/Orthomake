@@ -23,7 +23,7 @@ const startingPoints = [
   },
   {
     title: "Already Using a Prosthesis?",
-    image: "/images/prosthetic-walking.jpg",
+    image: "/images/Prosthesis-user.jpg",
     imageAlt: "Patient using a lower-limb prosthesis",
     body: "Socket adjustments, replacements, and follow-up care as your residual limb, socket fit, or prosthetic needs change.",
     href: "/faq#fitting",
