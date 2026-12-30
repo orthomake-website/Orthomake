@@ -1,6 +1,8 @@
 import Link from "next/link";
 
 import HeroSlideshow from "@/components/HeroSlideshow";
+import ScientificBackground from "@/components/ScientificBackground";
+
 import { CallToAction } from "@/components/sections/CallToAction";
 import { FaqItems } from "@/components/sections/FaqList";
 import { ArrowLink, ButtonLink } from "@/components/ui/Button";
@@ -32,12 +34,14 @@ export default function HomePage() {
 
   return (
     <>
-      {/* Hero */}
+      {/* Hero with Animated Scientific Background */}
       <section
         aria-labelledby="hero-heading"
-        className="border-b border-line bg-[#F4F6F8]"
+        className="relative isolate overflow-hidden border-b border-line bg-[#F4F6F8]"
       >
-        <Container className="grid gap-12 py-14 sm:py-20 lg:grid-cols-[1.4fr_1fr] lg:items-center">
+        <ScientificBackground />
+
+        <Container className="relative z-10 grid gap-12 py-14 sm:py-20 lg:grid-cols-[1.4fr_1fr] lg:items-center">
           <div>
             <p className="font-display text-base font-semibold tracking-[0.08em] text-muted uppercase">
               PROSTHETIC CARE | OTTAWA, ONTARIO
@@ -47,13 +51,14 @@ export default function HomePage() {
               id="hero-heading"
               className="mt-4 text-4xl sm:text-5xl lg:text-[3.4rem]"
             >
-              Advancing Prosthetic Care Through Clinical Practice and Research
+              Advancing Prosthetic Care Through Clinical
+              Practice and Research
             </h1>
 
             <p className="mt-6 max-w-reading text-xl sm:text-[1.375rem]">
-              Personalized prosthetic care combining scientific research and
-              clinical expertise to improve comfort, mobility, and quality of
-              life.
+              Personalized prosthetic care combining scientific
+              research and clinical expertise to improve
+              comfort, mobility, and quality of life.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-4">
@@ -98,6 +103,7 @@ export default function HomePage() {
 
                 <span className="mt-auto inline-flex items-center gap-2 pt-2 font-bold text-brand underline decoration-2">
                   {item.cta}
+
                   <Icon
                     name="arrowRight"
                     className="size-5"
@@ -132,7 +138,6 @@ export default function HomePage() {
         </div>
       </Section>
 
-      {/* Call to Action */}
       <CallToAction />
     </>
   );
