@@ -405,7 +405,9 @@ export default function JourneyPage() {
 
               </div>
 
-              {/* STEP PHOTOGRAPH */}
+              {/* ========================================
+                  SAME SIZE FOR ALL FIVE PHOTOGRAPHS
+              ======================================== */}
 
               <div
                 className={
@@ -415,36 +417,17 @@ export default function JourneyPage() {
                 }
               >
 
-                {index === 2 ? (
-
-                  /* WIDE CASTING, FABRICATION AND FITTING IMAGE */
+                <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#F4F6F8]">
 
                   <Image
                     src={step.image}
                     alt={step.alt}
-                    width={2048}
-                    height={727}
+                    fill
                     sizes="(max-width: 1023px) 100vw, 50vw"
-                    className="h-auto w-full rounded-xl object-contain"
+                    className="object-contain"
                   />
 
-                ) : (
-
-                  /* STANDARD STEP PHOTOGRAPHS */
-
-                  <div className="relative aspect-[4/3] overflow-hidden rounded-xl bg-white">
-
-                    <Image
-                      src={step.image}
-                      alt={step.alt}
-                      fill
-                      sizes="(max-width: 1023px) 100vw, 50vw"
-                      className="object-contain"
-                    />
-
-                  </div>
-
-                )}
+                </div>
 
               </div>
 
