@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 import HeroSlideshow from "@/components/HeroSlideshow";
 
@@ -14,12 +15,16 @@ import { bookHref, site } from "@/lib/site";
 const startingPoints = [
   {
     title: "New to Limb Loss?",
+    image: "/images/new-to-limb-loss.jpg",
+    imageAlt: "Bilateral below-knee residual limbs",
     body: "Learn what to expect after amputation, from residual limb healing and preparation to walking with your first prosthesis.",
     href: "/your-journey",
     cta: "Your journey, step by step",
   },
   {
     title: "Already Using a Prosthesis?",
+    image: "/images/prosthetic-walking.jpg",
+    imageAlt: "Patient using a lower-limb prosthesis",
     body: "Socket adjustments, replacements, and follow-up care as your residual limb, socket fit, or prosthetic needs change.",
     href: "/faq#fitting",
     cta: "Fitting and ongoing care",
@@ -90,6 +95,17 @@ export default function HomePage() {
                 href={item.href}
                 className="group flex h-full flex-col gap-3 rounded-2xl border-2 border-line bg-[#F4F6F8] p-7 no-underline transition-colors duration-300 ease-in-out hover:border-brand hover:bg-[#E6EFF8] focus-visible:border-brand focus-visible:bg-[#E6EFF8]"
               >
+                {/* Small photograph */}
+                <div className="relative mx-auto mb-3 h-40 w-full max-w-[220px] overflow-hidden rounded-xl">
+                  <Image
+                    src={item.image}
+                    alt={item.imageAlt}
+                    fill
+                    sizes="220px"
+                    className="object-contain"
+                  />
+                </div>
+
                 <span className="font-display text-2xl font-bold text-brand">
                   {item.title}
                 </span>
