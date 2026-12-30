@@ -25,62 +25,68 @@ export default function AboutPage() {
     <>
       {/* PROFILE HEADER */}
 
-      <section className="border-b border-line bg-mist py-12 sm:py-16">
+      <section className="border-b border-line bg-mist py-10 sm:py-12">
         <Container>
-          <div className="mx-auto flex max-w-5xl flex-col items-start gap-8 sm:flex-row sm:items-center sm:justify-between">
+          <div className="mx-auto max-w-5xl">
 
-            <div className="max-w-2xl">
+            <p className="mb-5 text-sm font-bold uppercase tracking-widest text-brand">
+              Meet Your Prosthetist
+            </p>
 
-              <p className="mb-3 text-sm font-bold uppercase tracking-widest text-brand">
-                Meet Your Prosthetist
-              </p>
+            <div className="flex flex-col items-start gap-6 sm:flex-row sm:items-center sm:gap-8">
 
-              <h1 className="text-3xl font-bold text-brand sm:text-4xl lg:text-5xl">
-                {clinician.name}
-              </h1>
+              {/* PROFILE PHOTO */}
 
-              <p className="mt-4 text-lg font-bold">
-                {clinician.role}
-              </p>
+              <div className="shrink-0">
+                <Image
+                  src="/images/Hossein.jpg"
+                  alt="Hossein Gholizadeh, Canadian-Certified Prosthetist and Researcher"
+                  width={170}
+                  height={170}
+                  priority
+                  className="h-auto w-[150px] rounded-lg object-contain sm:w-[170px]"
+                />
+              </div>
 
-              <p className="mt-4 max-w-xl text-base leading-relaxed">
-                Combining clinical expertise and scientific
-                research to advance personalized prosthetic care.
-              </p>
+              {/* NAME AND PROFESSIONAL DETAILS */}
 
-              <nav
-                aria-label="On this page"
-                className="mt-6 flex flex-wrap gap-x-8 gap-y-3"
+              <div className="max-w-2xl">
+
+                <h1 className="text-3xl font-bold text-brand sm:text-4xl lg:text-5xl">
+                  {clinician.name}
+                </h1>
+
+                <p className="mt-3 text-lg font-bold">
+                  {clinician.role}
+                </p>
+
+                <p className="mt-3 max-w-xl text-base leading-relaxed">
+                  Combining clinical expertise and scientific
+                  research to advance personalized prosthetic care.
+                </p>
+
+              </div>
+
+            </div>
+
+            <nav
+              aria-label="On this page"
+              className="mt-6 flex flex-wrap gap-x-8 gap-y-3"
+            >
+              <a
+                href="#approach"
+                className="font-bold text-brand underline"
               >
-                <a
-                  href="#approach"
-                  className="font-bold text-brand underline"
-                >
-                  Our approach
-                </a>
+                Our approach
+              </a>
 
-                <a
-                  href="#research"
-                  className="font-bold text-brand underline"
-                >
-                  Research projects
-                </a>
-              </nav>
-
-            </div>
-
-            {/* PROFILE PHOTO */}
-
-            <div className="shrink-0 self-center sm:self-auto">
-              <Image
-                src="/images/Hossein.jpg"
-                alt="Hossein Gholizadeh, Canadian-Certified Prosthetist and Researcher"
-                width={170}
-                height={210}
-                priority
-                className="h-auto w-[150px] rounded-lg object-contain sm:w-[170px]"
-              />
-            </div>
+              <a
+                href="#research"
+                className="font-bold text-brand underline"
+              >
+                Research projects
+              </a>
+            </nav>
 
           </div>
         </Container>
@@ -163,7 +169,9 @@ export default function AboutPage() {
               rel="noopener noreferrer"
               className="mt-8 inline-flex items-center gap-2 font-bold text-brand underline"
             >
-              <span>Connect with Hossein on LinkedIn</span>
+              <span>
+                Connect with Hossein on LinkedIn
+              </span>
 
               <Icon
                 name="external"
