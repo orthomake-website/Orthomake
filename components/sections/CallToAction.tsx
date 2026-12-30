@@ -2,11 +2,11 @@ import { ButtonLink } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { bookHref, site } from "@/lib/site";
 
-/** The "ready to talk?" band near the bottom of each page. */
+/** Call-to-action section near the bottom of each page. */
 export function CallToAction({
-  title = "Ready to talk about your prosthetic care?",
-  body = "Call us, or send a request and we will call you back.",
-  primary = { label: "Book an appointment", href: bookHref },
+  title = "Looking for Prosthetic Care?",
+  body = "Whether you need your first prosthesis, a replacement, or adjustments to your existing prosthesis, we are here to help.",
+  primary = { label: "Request an Appointment", href: bookHref },
 }: {
   title?: string;
   body?: string;
