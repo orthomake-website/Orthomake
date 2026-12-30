@@ -9,6 +9,10 @@ const images = [
     alt: "Clinical prosthetic fitting",
   },
   {
+    src: "/images/TT%20Prostheses.jpg",
+    alt: "Transtibial prostheses",
+  },
+  {
     src: "/images/Adjusting%20alignment.jpg",
     alt: "Prosthetic alignment adjustment",
   },
@@ -23,10 +27,6 @@ const images = [
   {
     src: "/images/T-Leg.jpg",
     alt: "Innovative temporary prosthetic leg",
-  },
-  {
-    src: "/images/TT%20Prostheses.jpg",
-    alt: "Transtibial prostheses",
   },
   {
     src: "/images/bicycle.jpg",
@@ -63,7 +63,7 @@ export default function HeroSlideshow() {
             src={image.src}
             alt={image.alt}
             aria-hidden={index !== current}
-            className={`absolute inset-0 h-full w-full object-contain transition-opacity duration-500 motion-reduce:transition-none ${
+            className={`absolute inset-0 h-full w-full object-contain transition-opacity duration-[1500ms] ease-in-out motion-reduce:transition-none ${
               index === current ? "opacity-100" : "opacity-0"
             }`}
           />
