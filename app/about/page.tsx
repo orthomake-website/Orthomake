@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 
 import { CallToAction } from "@/components/sections/CallToAction";
-import { PageHeader } from "@/components/sections/PageHeader";
 import { ResearchList } from "@/components/sections/ResearchList";
+import { Container } from "@/components/ui/Container";
 import { Icon } from "@/components/ui/Icon";
 import { Section, SectionHeading } from "@/components/ui/Section";
 import { site } from "@/lib/site";
+
 import {
   approach,
   clinician,
@@ -15,95 +17,251 @@ import {
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Meet Hossein Gholizadeh, PhD, CP(c), a Canadian-Certified Prosthetist, and learn more about prosthetic care at ORTHOMAKE",
+    "Meet Hossein Gholizadeh, PhD, CP(c), a Canadian-Certified Prosthetist, and learn more about prosthetic care at ORTHOMAKE.",
 };
 
 export default function AboutPage() {
   return (
     <>
-      <PageHeader title={clinician.name} intro={<p className="font-bold">{clinician.role}</p>}>
-        <nav aria-label="On this page" className="flex flex-wrap gap-x-8 gap-y-3">
-          <a href="#approach" className="font-bold text-brand underline">
-            Our approach
-          </a>
-          <a href="#research" className="font-bold text-brand underline">
-            Research projects
-          </a>
-        </nav>
-      </PageHeader>
+      {/* PROFILE HEADER */}
+
+      <section className="border-b border-line bg-mist py-12 sm:py-16">
+        <Container>
+          <div className="mx-auto flex max-w-5xl flex-col items-start gap-8 sm:flex-row sm:items-center sm:justify-between">
+
+            <div className="max-w-2xl">
+
+              <p className="mb-3 text-sm font-bold uppercase tracking-widest text-brand">
+                Meet Your Prosthetist
+              </p>
+
+              <h1 className="text-3xl font-bold text-brand sm:text-4xl lg:text-5xl">
+                {clinician.name}
+              </h1>
+
+              <p className="mt-4 text-lg font-bold">
+                {clinician.role}
+              </p>
+
+              <p className="mt-4 max-w-xl text-base leading-relaxed">
+                Combining clinical expertise and scientific
+                research to advance personalized prosthetic care.
+              </p>
+
+              <nav
+                aria-label="On this page"
+                className="mt-6 flex flex-wrap gap-x-8 gap-y-3"
+              >
+                <a
+                  href="#approach"
+                  className="font-bold text-brand underline"
+                >
+                  Our approach
+                </a>
+
+                <a
+                  href="#research"
+                  className="font-bold text-brand underline"
+                >
+                  Research projects
+                </a>
+              </nav>
+
+            </div>
+
+            {/* PROFILE PHOTO */}
+
+            <div className="shrink-0 self-center sm:self-auto">
+              <Image
+                src="/images/Hossein.jpg"
+                alt="Hossein Gholizadeh, Canadian-Certified Prosthetist and Researcher"
+                width={170}
+                height={210}
+                priority
+                className="h-auto w-[150px] rounded-lg object-contain sm:w-[170px]"
+              />
+            </div>
+
+          </div>
+        </Container>
+      </section>
+
+      {/* PROFESSIONAL ACHIEVEMENTS */}
+
+      <Section labelledBy="highlights-heading">
+
+        <h2 id="highlights-heading" className="sr-only">
+          Professional achievements
+        </h2>
+
+        <div className="mx-auto grid max-w-5xl grid-cols-1 gap-5 sm:grid-cols-3">
+
+          <div className="rounded-xl border border-line bg-mist p-6 text-center">
+
+            <p className="text-4xl font-bold text-brand">
+              30+
+            </p>
+
+            <p className="mt-3 font-medium">
+              Years of clinical, academic and research experience
+            </p>
+
+          </div>
+
+          <div className="rounded-xl border border-line bg-mist p-6 text-center">
+
+            <p className="text-4xl font-bold text-brand">
+              60+
+            </p>
+
+            <p className="mt-3 font-medium">
+              Scientific publications
+            </p>
+
+          </div>
+
+          <div className="rounded-xl border border-line bg-mist p-6 text-center">
+
+            <p className="text-2xl font-bold text-brand">
+              ISPO
+            </p>
+
+            <p className="mt-3 font-medium">
+              Recipient of the Forchheimer Prize
+            </p>
+
+          </div>
+
+        </div>
+
+      </Section>
+
+      {/* CLINICAL AND RESEARCH BACKGROUND */}
 
       <Section labelledBy="bio-heading">
-        <div className="grid gap-12 lg:grid-cols-[1.5fr_1fr]">
-          <div>
-            <h2 id="bio-heading" className="sr-only">
-              Biography
-            </h2>
-            <div className="prose-copy max-w-reading">
-              {clinician.bio.map((paragraph) => (
-                <p key={paragraph.slice(0, 40)}>{paragraph}</p>
-              ))}
-            </div>
-            {true ? (
-  <a
-    href={clinician.linkedInUrl}
-    target="_blank"
-    rel="noopener noreferrer"
-    className="mt-8 inline-flex items-center gap-2 font-bold text-brand underline"
-  >
-    <span>Connect with Hossein on LinkedIn</span>
-    <Icon name="external" className="size-5" />
-  </a>
-) : null}
+
+        <div className="mx-auto max-w-5xl">
+
+          <SectionHeading id="bio-heading">
+            Clinical and Research Background
+          </SectionHeading>
+
+          <div className="prose-copy mt-6 max-w-none leading-relaxed">
+
+            {clinician.bio.map((paragraph) => (
+              <p key={paragraph.slice(0, 40)}>
+                {paragraph}
+              </p>
+            ))}
+
           </div>
-          <aside aria-labelledby="highlights-heading" className="self-start rounded-2xl bg-mist p-7">
-            <h3 id="highlights-heading" className="text-2xl">
-              At a glance
-            </h3>
-            <ul className="mt-5 flex flex-col gap-4">
-              {clinician.highlights.map((item) => (
-                <li key={item} className="flex items-start gap-3">
-                  <Icon name="check" className="mt-1 size-6 text-brand" strokeWidth={3} />
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-          </aside>
+
+          {clinician.linkedInUrl && (
+            <a
+              href={clinician.linkedInUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-8 inline-flex items-center gap-2 font-bold text-brand underline"
+            >
+              <span>Connect with Hossein on LinkedIn</span>
+
+              <Icon
+                name="external"
+                className="size-5"
+              />
+            </a>
+          )}
+
         </div>
+
       </Section>
 
-      <Section tone="mist" id="approach" labelledBy="approach-heading" width="prose">
-        <h2 id="approach-heading" className="text-3xl sm:text-4xl">
-          {approach.title}
-        </h2>
-        <div className="prose-copy mt-6">
-          {approach.paragraphs.map((paragraph) => (
-            <p key={paragraph.slice(0, 40)}>{paragraph}</p>
-          ))}
+      {/* CLINICAL APPROACH */}
+
+      <Section
+        tone="mist"
+        id="approach"
+        labelledBy="approach-heading"
+      >
+
+        <div className="mx-auto max-w-5xl">
+
+          <h2
+            id="approach-heading"
+            className="text-3xl font-bold text-brand sm:text-4xl"
+          >
+            {approach.title}
+          </h2>
+
+          <div className="prose-copy mt-6 max-w-4xl">
+
+            {approach.paragraphs.map((paragraph) => (
+              <p key={paragraph.slice(0, 40)}>
+                {paragraph}
+              </p>
+            ))}
+
+          </div>
+
         </div>
+
       </Section>
 
-      <Section id="research" labelledBy="research-heading">
-  <SectionHeading id="research-heading">Research projects</SectionHeading>
+      {/* RESEARCH AND INNOVATION */}
 
-  <div className="max-w-reading">
-    <section aria-labelledby="current-heading">
-      <h3 id="current-heading" className="mb-4 font-display text-2xl text-ink">
-        Current research
-      </h3>
-      <ResearchList projects={currentResearch} />
-    </section>
-  </div>
+      <Section
+        id="research"
+        labelledBy="research-heading"
+      >
 
-  <p className="mt-12 max-w-reading">
-    To learn more about our research projects and scientific publications, please email us at{" "}
-    <a href={`mailto:${site.email}`} className="font-bold text-brand underline">
-      {site.email}
-    </a>
-    .
-  </p>
-</Section>
+        <div className="mx-auto max-w-5xl">
+
+          <SectionHeading id="research-heading">
+            Research and Innovation
+          </SectionHeading>
+
+          <p className="mb-8 mt-4 max-w-3xl leading-relaxed">
+            Translating scientific knowledge into practical
+            prosthetic solutions to improve comfort, mobility
+            and quality of life.
+          </p>
+
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+
+            {currentResearch.map((project, index) => (
+              <div
+                key={index}
+                className="rounded-xl border border-line bg-mist p-6"
+              >
+                <ResearchList projects={[project]} />
+              </div>
+            ))}
+
+          </div>
+
+          <p className="mt-10 max-w-3xl">
+
+            To learn more about our research projects and
+            scientific publications, please email us at{" "}
+
+            <a
+              href={`mailto:${site.email}`}
+              className="font-bold text-brand underline"
+            >
+              {site.email}
+            </a>
+            .
+
+          </p>
+
+        </div>
+
+      </Section>
+
+      {/* CONTACT AND CONSULTATION */}
 
       <CallToAction />
+
     </>
   );
 }
