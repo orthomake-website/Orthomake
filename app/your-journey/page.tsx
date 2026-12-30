@@ -96,7 +96,7 @@ export default function JourneyPage() {
             </p>
 
             <p>
-              Every person's journey is different. Together, we develop
+              Every person&apos;s journey is different. Together, we develop
               a personalized prosthetic care plan based on your individual
               needs, physical abilities, lifestyle, and personal goals.
             </p>
@@ -312,9 +312,12 @@ export default function JourneyPage() {
           first consultation to ongoing support.
         </p>
 
-        {/* FIVE-STEP OVERVIEW */}
+        {/* CLICKABLE FIVE-STEP OVERVIEW */}
 
-        <div className="mb-14 grid grid-cols-2 gap-4 sm:grid-cols-5">
+        <nav
+          aria-label="Prosthetic journey stages"
+          className="mb-14 grid grid-cols-2 gap-4 sm:grid-cols-5"
+        >
 
           {[
             "Assessment",
@@ -324,22 +327,25 @@ export default function JourneyPage() {
             "Follow-up",
           ].map((label, index) => (
 
-            <div
+            <a
               key={label}
-              className="flex flex-col items-center gap-3 text-center"
+              href={`#step-${index + 1}`}
+              className="group flex flex-col items-center gap-3 rounded-lg text-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#002060]"
             >
-              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#002060] text-lg font-bold text-white">
+
+              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#002060] text-lg font-bold text-white transition-all duration-200 group-hover:scale-110 group-hover:bg-[#0077B6] group-focus-visible:bg-[#0077B6] motion-reduce:transition-none motion-reduce:transform-none">
                 {index + 1}
               </div>
 
-              <span className="text-sm font-semibold text-[#002060]">
+              <span className="text-sm font-semibold text-[#002060] transition-colors group-hover:text-[#0077B6] group-hover:underline">
                 {label}
               </span>
-            </div>
+
+            </a>
 
           ))}
 
-        </div>
+        </nav>
 
         {/* DETAILED JOURNEY STEPS */}
 
@@ -349,7 +355,8 @@ export default function JourneyPage() {
 
             <div
               key={step.title}
-              className="grid items-center gap-8 border-b border-slate-200 pb-12 last:border-b-0 last:pb-0 lg:grid-cols-2 lg:gap-12"
+              id={`step-${index + 1}`}
+              className="scroll-mt-28 grid items-center gap-8 border-b border-slate-200 pb-12 last:border-b-0 last:pb-0 lg:grid-cols-2 lg:gap-12"
             >
 
               {/* STEP TEXT */}
