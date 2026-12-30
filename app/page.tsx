@@ -3,13 +3,11 @@ import Link from "next/link";
 import HeroSlideshow from "@/components/HeroSlideshow";
 import { CallToAction } from "@/components/sections/CallToAction";
 import { FaqItems } from "@/components/sections/FaqList";
-import { JourneyStepsCompact } from "@/components/sections/JourneySteps";
 import { ArrowLink, ButtonLink } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { Icon } from "@/components/ui/Icon";
 import { Section, SectionHeading } from "@/components/ui/Section";
 import { faqGroups, featuredFaqIds } from "@/lib/data/faqs";
-import { journeyIntro, journeySteps } from "@/lib/data/journey";
 import { bookHref, site } from "@/lib/site";
 
 const startingPoints = [
@@ -77,7 +75,7 @@ export default function HomePage() {
         </Container>
       </section>
 
-      {/* Starting points */}
+      {/* Prosthetic Care at Every Stage */}
       <Section labelledBy="start-heading">
         <SectionHeading id="start-heading">
           Prosthetic Care at Every Stage
@@ -111,23 +109,12 @@ export default function HomePage() {
         </ul>
       </Section>
 
-      {/* Journey summary */}
-      <Section tone="mist" labelledBy="journey-heading">
-        <SectionHeading id="journey-heading" intro={journeyIntro}>
-          Your prosthetic journey
-        </SectionHeading>
-
-        <JourneyStepsCompact steps={journeySteps} />
-
-        <div className="mt-10">
-          <ButtonLink href="/your-journey" variant="secondary">
-            See each step in detail
-          </ButtonLink>
-        </div>
-      </Section>
-
       {/* FAQs */}
-      <Section labelledBy="faq-heading" width="prose">
+      <Section
+        tone="mist"
+        labelledBy="faq-heading"
+        width="prose"
+      >
         <SectionHeading id="faq-heading">
           Common Questions
         </SectionHeading>
@@ -135,11 +122,17 @@ export default function HomePage() {
         <FaqItems faqs={featuredFaqs} />
 
         <div className="mt-8 flex flex-wrap gap-x-10 gap-y-4">
-          <ArrowLink href="/faq">See All Questions</ArrowLink>
-          <ArrowLink href="/faq#funding">Funding</ArrowLink>
+          <ArrowLink href="/faq">
+            See All Questions
+          </ArrowLink>
+
+          <ArrowLink href="/faq#funding">
+            Funding
+          </ArrowLink>
         </div>
       </Section>
 
+      {/* Call to Action */}
       <CallToAction />
     </>
   );
