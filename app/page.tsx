@@ -14,13 +14,13 @@ import { bookHref, site } from "@/lib/site";
 
 const startingPoints = [
   {
-    title: "I am new to limb loss",
+    title: "New to Limb Loss?",
     body: "Learn what to expect after amputation, from residual limb healing and preparation to walking with your first prosthesis.",
     href: "/your-journey",
     cta: "Your journey, step by step",
   },
   {
-    title: "I already use a prosthesis",
+    title: "Already Using a Prosthesis?",
     body: "Socket adjustments, replacements, and follow-up care as your residual limb, socket fit, or prosthetic needs change.",
     href: "/faq#fitting",
     cta: "Fitting and ongoing care",
@@ -80,7 +80,7 @@ export default function HomePage() {
       {/* Starting points */}
       <Section labelledBy="start-heading">
         <SectionHeading id="start-heading">
-          Explore Our Prosthetic Services
+          Prosthetic Care at Every Stage
         </SectionHeading>
 
         <ul className="grid w-full grid-cols-1 gap-6 md:grid-cols-2">
