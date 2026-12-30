@@ -1,7 +1,6 @@
 import Link from "next/link";
 
 import HeroSlideshow from "@/components/HeroSlideshow";
-import ScientificBackground from "@/components/ScientificBackground";
 
 import { CallToAction } from "@/components/sections/CallToAction";
 import { FaqItems } from "@/components/sections/FaqList";
@@ -34,14 +33,12 @@ export default function HomePage() {
 
   return (
     <>
-      {/* Hero with Animated Scientific Background */}
+      {/* Hero */}
       <section
         aria-labelledby="hero-heading"
-        className="relative isolate overflow-hidden border-b border-line bg-[#F4F6F8]"
+        className="border-b border-line bg-[#F4F6F8]"
       >
-        <ScientificBackground />
-
-        <Container className="relative z-10 grid gap-12 py-14 sm:py-20 lg:grid-cols-[1.4fr_1fr] lg:items-center">
+        <Container className="grid gap-12 py-14 sm:py-20 lg:grid-cols-[1.4fr_1fr] lg:items-center">
           <div>
             <p className="font-display text-base font-semibold tracking-[0.08em] text-muted uppercase">
               PROSTHETIC CARE | OTTAWA, ONTARIO
