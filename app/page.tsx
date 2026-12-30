@@ -138,7 +138,15 @@ export default function HomePage() {
         </div>
       </Section>
 
-      <CallToAction />
+      {/* Homepage Call-to-Action */}
+      <CallToAction
+        title="Looking for Prosthetic Care?"
+        body="Whether you need your first prosthesis, a replacement, or adjustments to your existing prosthesis, we are here to help."
+        primary={{
+          label: "Request an Appointment",
+          href: bookHref,
+        }}
+      />
     </>
   );
 }
