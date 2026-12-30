@@ -28,6 +28,10 @@ const images = [
     src: "/images/Running.jpg",
     alt: "Running with a prosthesis",
   },
+  {
+    src: "/images/bicycle.jpg",
+    alt: "Cycling with a prosthesis",
+  },
 ];
 
 export default function HeroSlideshow() {
