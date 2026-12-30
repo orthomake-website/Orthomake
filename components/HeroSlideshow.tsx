@@ -13,20 +13,24 @@ const images = [
     alt: "Prosthetic alignment adjustment",
   },
   {
+    src: "/images/bilateral-prostheses.jpg",
+    alt: "Bilateral transtibial prostheses",
+  },
+  {
+    src: "/images/prosthetic-walking.jpg",
+    alt: "Prosthetic gait training in parallel bars",
+  },
+  {
+    src: "/images/TF%20prosthetic-fitting.jpg",
+    alt: "Transfemoral prosthetic fitting",
+  },
+  {
     src: "/images/T-Leg.jpg",
     alt: "Innovative temporary prosthetic leg",
   },
   {
-    src: "/images/Harley.jpg",
-    alt: "Personalized prosthetic socket design",
-  },
-  {
     src: "/images/TT%20Prostheses.jpg",
     alt: "Transtibial prostheses",
-  },
-  {
-    src: "/images/Running.jpg",
-    alt: "Running with a prosthesis",
   },
   {
     src: "/images/bicycle.jpg",
