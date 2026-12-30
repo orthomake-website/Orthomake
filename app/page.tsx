@@ -26,12 +26,6 @@ const startingPoints = [
     href: "/faq#fitting",
     cta: "Fitting and ongoing care",
   },
-  {
-    title: "I am referring a patient",
-    body: "Call or email us to refer a patient for a prosthetic assessment.",
-    href: "/contact",
-    cta: "Contact the clinic",
-  },
 ];
 
 export default function HomePage() {
