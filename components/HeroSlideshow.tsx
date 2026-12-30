@@ -21,10 +21,6 @@ const images = [
     alt: "Prosthetic gait training in parallel bars",
   },
   {
-    src: "/images/TF%20prosthetic-fitting.jpg",
-    alt: "Transfemoral prosthetic fitting",
-  },
-  {
     src: "/images/T-Leg.jpg",
     alt: "Innovative temporary prosthetic leg",
   },
