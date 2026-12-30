@@ -1,19 +1,16 @@
+
 import Link from "next/link";
 
 import HeroSlideshow from "@/components/HeroSlideshow";
 import { CallToAction } from "@/components/sections/CallToAction";
-import { ClinicDetails } from "@/components/sections/ClinicDetails";
 import { FaqItems } from "@/components/sections/FaqList";
 import { JourneyStepsCompact } from "@/components/sections/JourneySteps";
-import { SolutionTile } from "@/components/sections/SolutionCard";
 import { ArrowLink, ButtonLink } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { Icon } from "@/components/ui/Icon";
 import { Section, SectionHeading } from "@/components/ui/Section";
 import { faqGroups, featuredFaqIds } from "@/lib/data/faqs";
 import { journeyIntro, journeySteps } from "@/lib/data/journey";
-import { clinician } from "@/lib/data/research";
-import { solutions } from "@/lib/data/solutions";
 import { bookHref, site } from "@/lib/site";
 
 const startingPoints = [
@@ -66,13 +63,17 @@ export default function HomePage() {
               </ButtonLink>
             </div>
           </div>
-        <HeroSlideshow />
+
+          <HeroSlideshow />
+
         </Container>
       </section>
 
       {/* Starting points */}
       <Section labelledBy="start-heading">
-        <SectionHeading id="start-heading">Explore Our Prosthetic Services</SectionHeading>
+        <SectionHeading id="start-heading">
+          Explore Our Prosthetic Services
+        </SectionHeading>
         <ul className="grid gap-6 md:grid-cols-3">
           {startingPoints.map((item) => (
             <li key={item.title}>
@@ -80,7 +81,9 @@ export default function HomePage() {
                 href={item.href}
                 className="group flex h-full flex-col gap-3 rounded-2xl border-2 border-line p-7 no-underline hover:border-brand hover:bg-mist"
               >
-                <span className="font-display text-2xl font-bold text-brand">{item.title}</span>
+                <span className="font-display text-2xl font-bold text-brand">
+                  {item.title}
+                </span>
                 <span className="text-ink">{item.body}</span>
                 <span className="mt-auto inline-flex items-center gap-2 pt-2 font-bold text-brand underline decoration-2">
                   {item.cta}
@@ -105,55 +108,11 @@ export default function HomePage() {
         </div>
       </Section>
 
-      {/* Solutions summary */}
-      <Section labelledBy="solutions-heading">
-        <SectionHeading
-          id="solutions-heading"
-          intro="The right prosthesis depends on the level of limb loss, your residual limb, your physical abilities, daily activities and personal goals."
-        >
-          Lower-limb prosthetic solutions
-        </SectionHeading>
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {solutions.map((solution) => (
-            <SolutionTile key={solution.slug} solution={solution} />
-          ))}
-        </ul>
-        <div className="mt-10">
-          <ArrowLink href="/prosthetic-solutions">Learn about each type of prosthesis</ArrowLink>
-        </div>
-      </Section>
-
-      {/* Clinician */}
-      <Section tone="mist" labelledBy="clinician-heading">
-        <div className="grid gap-10 lg:grid-cols-[1fr_1.3fr] lg:items-start">
-          <div>
-            <p className="font-display text-base font-semibold tracking-[0.08em] text-muted uppercase">
-              Who you will see
-            </p>
-            <h2 id="clinician-heading" className="mt-3 text-3xl sm:text-4xl">
-              {clinician.name}
-            </h2>
-            <p className="mt-3 text-xl font-bold text-muted">{clinician.role}</p>
-          </div>
-          <div>
-            <ul className="flex flex-col gap-4">
-              {clinician.highlights.map((item) => (
-                <li key={item} className="flex items-start gap-3">
-                  <Icon name="check" className="mt-1 size-6 text-brand" strokeWidth={3} />
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-            <div className="mt-8">
-              <ArrowLink href="/about">About Hossein and His Research</ArrowLink>
-            </div>
-          </div>
-        </div>
-      </Section>
-
       {/* FAQs */}
       <Section labelledBy="faq-heading" width="prose">
-        <SectionHeading id="faq-heading">Common Questions</SectionHeading>
+        <SectionHeading id="faq-heading">
+          Common Questions
+        </SectionHeading>
         <FaqItems faqs={featuredFaqs} />
         <div className="mt-8 flex flex-wrap gap-x-10 gap-y-4">
           <ArrowLink href="/faq">See All Questions</ArrowLink>
